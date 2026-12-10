@@ -3,355 +3,363 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chef Antoine Zulemaro, AZ Traiteur en Guyane</title>
-<meta name="description" content="AZ Traiteur, la cuisine du chef Antoine Zulemaro : cocktails dînatoires, buffets, dîners privés et événements d’entreprise en Guyane, avec les produits locaux.">
+<title>Antoine Zulemaro, chef traiteur en Guyane</title>
+<meta name="description" content="Antoine Zulemaro, chef guyanais, AZ Traiteur : réceptions privées, cocktails, buffets, dîners à domicile et événements d’entreprise en Guyane.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#24161D">
-<meta property="og:title" content="Chef Antoine Zulemaro, AZ Traiteur">
-<meta property="og:description" content="Cocktails, buffets et dîners privés en Guyane.">
+<meta name="theme-color" content="#1F2B23">
+<meta property="og:title" content="Antoine Zulemaro, chef traiteur en Guyane">
 <meta property="og:image" content="img/dessert.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Hanken+Grotesk:wght@200..500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/dessert.jpg">
 <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"FoodEstablishment",
-  "name":"AZ Traiteur",
-  "description":"Traiteur et chef à domicile en Guyane : cocktails dînatoires, buffets, dîners privés, événements d’entreprise.",
-  "founder":{"@type":"Person","name":"Antoine Zulemaro","jobTitle":"Chef"},
-  "foundingDate":"2021-03-18",
-  "telephone":"+594694499594",
-  "address":{"@type":"PostalAddress","addressLocality":"Rémire-Montjoly","postalCode":"97354","addressCountry":"GF"},
-  "areaServed":"Guyane",
-  "image":"img/dessert.jpg"
-}
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"AZ Traiteur","founder":{"@type":"Person","name":"Antoine Zulemaro","jobTitle":"Chef"},"foundingDate":"2021-03-18","telephone":"+594694499594","address":{"@type":"PostalAddress","addressLocality":"Rémire-Montjoly","postalCode":"97354","addressCountry":"GF"},"areaServed":"Guyane","image":"img/dessert.jpg"}
 </script>
 <style>
 :root{
-  --wassai:#24161D;
-  --wassai-2:#301F28;
-  --wassai-3:#3D2833;
-  --or:#D8BD5F;
-  --or-2:#E9D48A;
-  --porcelaine:#EEEDE8;
-  --porcelaine-2:#E3E1DA;
-  --ink:#24161D;
-  --muted:#6F5F67;
-  --serif:"Bodoni Moda",Didot,"Bodoni 72",serif;
-  --sans:"Jost",system-ui,sans-serif;
-  --ease:cubic-bezier(.22,.7,.18,1);
+  --paper:#EFEAE0;
+  --paper-2:#E4DDCF;
+  --canopee:#1F2B23;
+  --canopee-2:#27352B;
+  --ink:#1F2B23;
+  --muted:#5D655A;
+  --laterite:#A9542F;
+  --line:rgba(31,43,35,.22);
+  --line-l:rgba(239,234,224,.24);
+  --serif:"Sorts Mill Goudy",Garamond,"Times New Roman",serif;
+  --sans:"Hanken Grotesk",system-ui,sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--wassai);color:var(--porcelaine);font-family:var(--sans);font-weight:350;font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:1rem;line-height:1.7;letter-spacing:.015em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
-a{color:inherit}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--or);outline-offset:3px}
-.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(18px,4.5vw,56px)}
-.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--or);color:var(--wassai);padding:10px 16px}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+:focus-visible{outline:1px solid var(--laterite);outline-offset:4px}
+::selection{background:var(--canopee);color:var(--paper)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(20px,4vw,64px)}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--canopee);color:var(--paper);padding:10px 16px}
 .skip:focus{left:8px}
-.h2{font-family:var(--serif);font-optical-sizing:auto;font-weight:400;font-size:clamp(2.4rem,5.2vw,4.4rem);line-height:1.02;letter-spacing:-.015em;margin:0;text-wrap:balance}
-.h2 em{font-style:italic}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:500;font-size:1rem;letter-spacing:.01em;text-decoration:none;border:0;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s}
-.btn-or{background:var(--or);color:var(--wassai)}
-.btn-or:hover{background:var(--or-2)}
-.btn-ghost{border:1px solid rgba(238,237,232,.55);color:var(--porcelaine);background:transparent}
-.btn-ghost:hover{background:var(--porcelaine);color:var(--wassai)}
-svg.i{width:1.2em;height:1.2em;flex:none;fill:currentColor}
+
+.t-cap{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.t-title{font-family:var(--serif);font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.9rem,3.6vw,3.2rem);line-height:1.08;margin:0;text-wrap:balance}
+.t-quote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(1.6rem,3.4vw,3rem);line-height:1.22;margin:0;text-wrap:balance}
+.lk{display:inline-flex;align-items:center;gap:14px;padding:14px 22px;border:1px solid currentColor;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400;transition:background-color .6s var(--ease),color .6s var(--ease),border-color .6s var(--ease)}
+.lk:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lk.on-dark:hover{background:var(--paper);color:var(--canopee);border-color:var(--paper)}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .8s var(--ease);padding-bottom:3px}
+.ul:hover{background-size:100% 1px}
+.logo-m{display:block;background:currentColor;-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat}
+
+/* ---------- Écran d'ouverture ---------- */
+.intro-screen{position:fixed;inset:0;z-index:150;background:var(--canopee);color:var(--paper);display:grid;place-content:center;justify-items:center;gap:22px;transition:clip-path 1.3s var(--ease) .1s;clip-path:inset(0 0 0 0)}
+.intro-screen .logo-m{width:74px;height:74px;opacity:0;transform:translateY(10px);animation:in .9s var(--ease) .15s forwards}
+.intro-screen span{font-family:var(--serif);font-style:italic;font-size:1.2rem;opacity:0;animation:in .9s var(--ease) .35s forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.ready .intro-screen{clip-path:inset(0 0 100% 0);pointer-events:none}
 
 /* ---------- En-tête ---------- */
-.top{position:fixed;inset:0 0 auto;z-index:60;transition:background-color .4s ease,box-shadow .4s ease}
-.top.scrolled{background:rgba(36,22,29,.97);box-shadow:0 1px 0 rgba(216,189,95,.16)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
-.logo{display:flex;align-items:center;gap:14px;text-decoration:none;flex:none}
-.logo img{width:50px;height:50px}
-.logo span{font-family:var(--serif);font-size:1.05rem;line-height:1.1}
-.logo small{display:block;font-family:var(--sans);font-size:.78rem;opacity:.7;letter-spacing:.02em}
-.top nav{display:flex;gap:32px;font-size:.98rem}
-.top nav a{text-decoration:none;position:relative;padding:6px 0;opacity:.88}
-.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--or);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.top nav a:hover{opacity:1}
-.top nav a:hover::after{transform:scaleX(1);transform-origin:left}
-.right{display:flex;align-items:center;gap:18px}
-.langs{display:flex;gap:2px;font-size:.82rem;letter-spacing:.04em}
-.langs button{background:none;border:0;padding:8px 7px;cursor:pointer;opacity:.55;transition:opacity .25s,color .25s}
-.langs button:hover{opacity:1}
-.langs button[aria-pressed="true"]{opacity:1;color:var(--or)}
-.top .btn{min-height:44px;padding:0 20px;font-size:.95rem}
-.burger{display:none;width:48px;height:48px;border:1px solid rgba(238,237,232,.35);border-radius:50%;background:none;cursor:pointer;position:relative;flex:none}
-.burger span{position:absolute;left:14px;right:14px;height:1.5px;background:currentColor;transition:transform .5s var(--ease)}
-.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:27px}
-.menu-open .burger span:nth-child(1){transform:translateY(4px) rotate(45deg)}
-.menu-open .burger span:nth-child(2){transform:translateY(-4px) rotate(-45deg)}
-@media (max-width:1100px){.top nav{gap:22px}.logo span{display:none}}
-@media (max-width:920px){.top nav,.top .right .langs,.top .right .btn{display:none}.burger{display:block}.top .wrap{height:72px}.logo img{width:44px;height:44px}}
+.hd{position:fixed;inset:0 0 auto;z-index:60;color:var(--paper);transition:color .6s var(--ease),background-color .6s var(--ease),border-color .6s var(--ease);border-bottom:1px solid transparent}
+.hd .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}
+.hd.solid{background:var(--paper);color:var(--ink);border-bottom-color:var(--line)}
+.menu-btn{justify-self:start;display:flex;align-items:center;gap:14px;background:none;border:0;padding:12px 0;cursor:pointer}
+.menu-btn i{position:relative;width:28px;height:9px;display:block}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .7s var(--ease),width .7s var(--ease)}
+.menu-btn i::before{top:0}.menu-btn i::after{bottom:0;width:70%}
+.menu-btn:hover i::after{width:100%}
+.open .menu-btn i::before{transform:translateY(4px) rotate(20deg)}
+.open .menu-btn i::after{transform:translateY(-4px) rotate(-20deg);width:100%}
+.hd .home{justify-self:center;padding:6px}
+.hd .home .logo-m{width:46px;height:46px}
+.hd .r{justify-self:end;display:flex;align-items:center;gap:26px}
+.lang{position:relative}
+.lang>button{background:none;border:0;cursor:pointer;padding:12px 0;display:flex;gap:8px;align-items:center}
+.lang>button::after{content:"";width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.lang ul{position:absolute;right:-14px;top:100%;margin:0;padding:8px 0;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--line);min-width:150px;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .4s var(--ease),transform .4s var(--ease),visibility 0s .4s}
+.lang.show ul{opacity:1;visibility:visible;transform:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.lang li button{width:100%;text-align:left;background:none;border:0;padding:9px 16px;cursor:pointer;font-size:.9rem;letter-spacing:.04em}
+.lang li button:hover,.lang li button[aria-current="true"]{color:var(--laterite)}
+.hd .lk{padding:11px 18px}
+.hd:not(.solid) .lk:hover{background:var(--paper);color:var(--canopee);border-color:var(--paper)}
+.open .hd{color:var(--paper);background:transparent;border-bottom-color:transparent}
+.open .hd .lk,.open .hd .lang{opacity:0;pointer-events:none}
+@media (max-width:900px){.hd .wrap{height:68px}.hd .lk,.hd .lang{display:none}.menu-btn span{display:none}.hd .home .logo-m{width:40px;height:40px}}
 
-/* Menu mobile plein écran */
-.mnav{position:fixed;inset:0;z-index:55;background:var(--wassai);display:flex;flex-direction:column;justify-content:space-between;padding:110px 24px calc(28px + env(safe-area-inset-bottom));clip-path:circle(0 at calc(100% - 46px) 36px);transition:clip-path .75s var(--ease),visibility 0s .75s;visibility:hidden}
-.menu-open .mnav{clip-path:circle(150% at calc(100% - 46px) 36px);visibility:visible;transition:clip-path .75s var(--ease)}
-.mnav ul{list-style:none;margin:0;padding:0}
-.mnav li{overflow:hidden;border-bottom:1px solid rgba(216,189,95,.18)}
-.mnav li a{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-size:clamp(2.2rem,10vw,3.2rem);line-height:1.15;padding:12px 0;text-decoration:none;transform:translateY(100%);transition:transform .7s var(--ease)}
-.mnav li a small{font-family:var(--sans);font-size:.85rem;color:var(--or)}
-.menu-open .mnav li a{transform:none}
-.menu-open .mnav li:nth-child(2) a{transition-delay:.05s}.menu-open .mnav li:nth-child(3) a{transition-delay:.1s}.menu-open .mnav li:nth-child(4) a{transition-delay:.15s}.menu-open .mnav li:nth-child(5) a{transition-delay:.2s}
-.mnav .foot{display:flex;flex-direction:column;gap:20px;opacity:0;transition:opacity .5s ease .3s}
-.menu-open .mnav .foot{opacity:1}
-.mnav .langs{font-size:1rem}
-.mnav .langs button{padding:10px 12px 10px 0}
-.menu-open{overflow:hidden}
+/* ---------- Menu plein écran ---------- */
+.ov{position:fixed;inset:0;z-index:55;background:var(--canopee);color:var(--paper);display:grid;grid-template-columns:1.1fr .9fr;clip-path:inset(0 0 100% 0);transition:clip-path 1s var(--ease),visibility 0s 1s;visibility:hidden}
+.open .ov{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path 1s var(--ease)}
+.ov .links{display:flex;flex-direction:column;justify-content:center;padding:120px clamp(20px,6vw,96px) 40px}
+.ov ol{list-style:none;margin:0;padding:0}
+.ov li{overflow:hidden}
+.ov li a{display:block;font-family:var(--serif);font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.14;transform:translateY(105%);transition:transform 1s var(--ease),opacity .5s}
+.open .ov li a{transform:none}
+.open .ov li:nth-child(2) a{transition-delay:.06s}.open .ov li:nth-child(3) a{transition-delay:.12s}.open .ov li:nth-child(4) a{transition-delay:.18s}
+@media (hover:hover){.ov ol:hover a{opacity:.35}.ov ol a:hover{opacity:1}}
+.ov .meta{display:flex;flex-wrap:wrap;gap:16px 34px;margin-top:56px;font-size:.92rem;opacity:0;transition:opacity .6s ease .35s}
+.open .ov .meta{opacity:.85}
+.ov .meta button{background:none;border:0;padding:6px 0;cursor:pointer;letter-spacing:.06em}
+.ov .meta button[aria-current="true"]{text-decoration:underline;text-underline-offset:6px}
+.ov .pic{position:relative;overflow:hidden}
+.ov .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .9s var(--ease),transform 1.6s var(--ease)}
+.ov .pic img.on{opacity:1;transform:scale(1)}
+@media (max-width:900px){.ov{grid-template-columns:1fr}.ov .pic{display:none}.ov .links{justify-content:flex-end;padding-bottom:calc(36px + env(safe-area-inset-bottom))}}
+.open{overflow:hidden}
 
 /* ---------- Héros ---------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#0f0a0d}
+.hero{position:relative;height:100svh;min-height:600px;color:var(--paper);overflow:hidden;background:var(--canopee)}
 .hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.12);opacity:0;transition:transform 3s var(--ease),opacity 1.4s ease}
-.loaded .hero .bg img{transform:scale(1);opacity:1}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,14,19,.9) 0%,rgba(24,14,19,.55) 40%,rgba(24,14,19,0) 70%),linear-gradient(0deg,rgba(24,14,19,.85) 0%,rgba(24,14,19,0) 45%),linear-gradient(180deg,rgba(24,14,19,.6) 0%,rgba(24,14,19,0) 22%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:clamp(48px,8vh,96px)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,7.4vw,6.6rem);line-height:.98;letter-spacing:-.02em;margin:0 0 30px;max-width:12ch}
-.hero h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
-.hero h1 .l>span{display:block;transform:translateY(110%);transition:transform 1.2s var(--ease)}
-.loaded .hero h1 .l>span{transform:none}
-.loaded .hero h1 .l:nth-child(2)>span{transition-delay:.1s}
-.loaded .hero h1 .l:nth-child(3)>span{transition-delay:.2s}
-.hero .fade{opacity:0;transform:translateY(16px);transition:opacity 1s ease .6s,transform 1s var(--ease) .6s}
-.loaded .hero .fade{opacity:1;transform:none}
-.hero .lead{font-size:clamp(1.05rem,1.45vw,1.25rem);max-width:42ch;margin:0 0 34px;opacity:.9}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.hero .sign{position:absolute;right:clamp(18px,4.5vw,56px);bottom:clamp(48px,8vh,96px);z-index:2;text-align:right;font-size:.9rem;opacity:.8;line-height:1.4}
-.hero .sign b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.3rem;opacity:1;color:var(--or)}
-@media (max-width:920px){.hero .sign{display:none}.hero::after{background:linear-gradient(0deg,rgba(24,14,19,.95) 0%,rgba(24,14,19,.55) 55%,rgba(24,14,19,.35) 100%)}}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:58% 45%;transform:scale(1.1);transition:transform 2.6s var(--ease)}
+.ready .hero .bg img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,24,20,.55) 0%,rgba(18,24,20,0) 28%,rgba(18,24,20,0) 50%,rgba(18,24,20,.72) 100%)}
+.hero .ambient{position:absolute;z-index:2;left:clamp(20px,4vw,64px);top:118px;max-width:30ch;font-size:.9rem;line-height:1.55;margin:0;opacity:0;transition:opacity 1.2s ease 1.3s}
+.ready .hero .ambient{opacity:.92}
+.hero .name{position:absolute;z-index:2;left:0;right:0;bottom:clamp(92px,14vh,150px);text-align:center;margin:0;font-weight:400}
+.hero .name small{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2vw,1.7rem);letter-spacing:.02em;margin-bottom:.1em}
+.hero .name b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(3.6rem,15.5vw,15rem);line-height:.84;letter-spacing:-.01em;text-transform:uppercase}
+.hero .name .w{display:block;overflow:hidden}
+.hero .name .w>span{display:block;transform:translateY(102%);transition:transform 1.5s var(--ease) .55s}
+.hero .name small.w>span{transition-delay:.75s}
+.ready .hero .name .w>span{transform:none}
+.hero nav{position:absolute;z-index:2;left:0;right:0;bottom:clamp(28px,5vh,48px)}
+.hero nav .wrap{display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:clamp(1.05rem,1.8vw,1.65rem);text-transform:uppercase;letter-spacing:.02em}
+.hero nav a{opacity:0;transform:translateY(10px);transition:opacity 1s var(--ease) 1.1s,transform 1s var(--ease) 1.1s,background-size .8s var(--ease)}
+.ready .hero nav a{opacity:1;transform:none}
+@media (max-width:900px){.hero .name b{font-size:13.6vw}.hero .ambient{top:92px;font-size:.85rem}.hero nav .wrap{justify-content:center;gap:28px;font-size:.98rem}.hero nav a:nth-child(2){display:none}.hero .name{bottom:100px}}
 
-/* ---------- Intro (clair) ---------- */
-.intro{background:var(--porcelaine);color:var(--ink);padding:clamp(90px,12vw,170px) 0 clamp(80px,10vw,140px);overflow:hidden}
-.intro .statement{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.4vw,3rem);line-height:1.2;letter-spacing:-.01em;max-width:26ch;margin:0 0 clamp(56px,7vw,96px);text-wrap:pretty}
-.intro .statement em{font-style:italic;color:#8a6d1f}
-.intro .row{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2vw,28px);align-items:end}
-.intro .p1{grid-column:1/5}
-.intro .p2{grid-column:6/9;margin-bottom:clamp(60px,10vw,160px)}
-.intro .txt{grid-column:10/13;align-self:start}
-.intro .txt p{margin:0 0 18px;color:var(--muted)}
-.intro .txt p:first-child{color:var(--ink);font-size:1.12rem}
-.ph{overflow:hidden;margin:0;background:var(--porcelaine-2)}
-.ph img{width:100%;height:100%;object-fit:cover}
-.intro .p1 .ph{aspect-ratio:3/4}
-.intro .p2 .ph{aspect-ratio:2/3}
-.cap{font-size:.86rem;color:var(--muted);margin-top:10px}
-@media (max-width:920px){.intro .row{grid-template-columns:1fr 1fr}.intro .p1{grid-column:1/2}.intro .p2{grid-column:2/3;margin-bottom:60px}.intro .txt{grid-column:1/-1;margin-top:24px}}
+/* ---------- Manifeste ---------- */
+.manif{padding:clamp(120px,16vw,230px) 0 clamp(100px,12vw,180px)}
+.manif .q{max-width:24ch;margin:0 auto;text-align:center}
+.manif .by{display:block;text-align:center;margin-top:28px;color:var(--muted)}
+.manif .float{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:clamp(80px,10vw,150px);align-items:start}
+.manif .f1{grid-column:2/5}
+.manif .f2{grid-column:6/9;margin-top:180px}
+.manif .txt{grid-column:10/13;margin-top:40px;max-width:30ch}
+.manif .txt p{margin:0 0 16px;color:var(--muted)}
+.manif .txt p:first-child{color:var(--ink);font-size:1.08rem}
+@media (max-width:900px){.manif .float{grid-template-columns:repeat(6,1fr)}.manif .f1{grid-column:1/4}.manif .f2{grid-column:4/7;margin-top:110px}.manif .txt{grid-column:1/-1;margin-top:48px}}
+
+.m{position:relative;overflow:hidden;margin:0;background:var(--paper-2)}
+.m img{width:100%;height:100%;object-fit:cover}
+.r-34{aspect-ratio:3/4}.r-45{aspect-ratio:4/5}.r-23{aspect-ratio:2/3}.r-11{aspect-ratio:1}.r-32{aspect-ratio:3/2}
 
 /* ---------- Le chef ---------- */
-.chef{padding:clamp(90px,12vw,160px) 0;position:relative}
-.chef .grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px);align-items:center}
-.chef .ph{aspect-ratio:4/5}
-.chef .ph img{object-position:50% 20%}
-.chef .role{color:var(--or);font-size:1rem;margin:14px 0 30px}
-.chef p{max-width:50ch;margin:0 0 18px;opacity:.86}
-.chef blockquote{margin:44px 0 0;padding:0 0 0 28px;border-left:1px solid var(--or);font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.35;max-width:30ch}
-.chef blockquote footer{font-family:var(--sans);font-style:normal;font-size:.9rem;opacity:.7;margin-top:14px}
-.toques{display:inline-flex;align-items:center;gap:12px;margin-top:8px;padding:10px 0;font-size:.95rem}
-.toques svg{width:34px;height:34px;fill:none;stroke:var(--or);stroke-width:1.3}
-@media (max-width:920px){.chef .grid{grid-template-columns:1fr}.chef .ph{aspect-ratio:4/3}}
+.chef{padding:clamp(40px,6vw,100px) 0 clamp(110px,14vw,200px)}
+.chef .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end}
+.chef .p{grid-column:1/7}
+.chef .t{grid-column:8/12;padding-bottom:20px}
+.chef .t .t-cap{color:var(--muted);display:block;margin-bottom:26px}
+.chef .t .t-title{margin-bottom:34px}
+.chef .t p{margin:0 0 18px;max-width:46ch}
+.chef .t .lk{margin-top:22px}
+@media (max-width:900px){.chef .grid{grid-template-columns:1fr}.chef .p,.chef .t{grid-column:auto}.chef .t{padding-top:40px}}
 
 /* ---------- Prestations ---------- */
-.svc{background:var(--wassai-2);padding:clamp(90px,12vw,160px) 0}
-.svc .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
-.svc .head p{max-width:42ch;opacity:.82;margin:0;justify-self:end}
-.slist{list-style:none;margin:0;padding:0;border-top:1px solid rgba(216,189,95,.22)}
-.slist li{border-bottom:1px solid rgba(216,189,95,.22)}
-.slist .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:30px 0;position:relative}
-.slist h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.2vw,2.8rem);line-height:1.05;margin:0;transition:transform .6s var(--ease),color .4s}
-.slist p{margin:0;opacity:.78;max-width:46ch}
-.slist .thumb{display:none}
-.slist li:hover h3{transform:translateX(14px);color:var(--or)}
-.float{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/5;pointer-events:none;z-index:20;overflow:hidden;opacity:0;transform:translate3d(-50%,-50%,0) scale(.85);transition:opacity .35s ease,transform .5s var(--ease)}
-.float.on{opacity:1}
-.float img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s ease}
-.float img.on{opacity:1}
-@media (hover:none),(max-width:920px){.float{display:none}}
-@media (max-width:920px){.svc .head{grid-template-columns:1fr}.svc .head p{justify-self:start}.slist .row{grid-template-columns:96px 1fr;gap:6px 18px;padding:22px 0}.slist .thumb{display:block;grid-row:span 2;width:96px;aspect-ratio:1;overflow:hidden}.slist .thumb img{width:100%;height:100%;object-fit:cover}.slist li:hover h3{transform:none}}
+.svc{background:var(--canopee);color:var(--paper);padding:clamp(110px,14vw,190px) 0}
+.svc .head{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-bottom:clamp(60px,8vw,110px)}
+.svc .head .t-title{grid-column:1/7}
+.svc .head p{grid-column:9/13;margin:0;opacity:.75;align-self:end;max-width:34ch}
+.svc .body{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.slist{grid-column:1/8;list-style:none;margin:0;padding:0;border-top:1px solid var(--line-l)}
+.slist li{border-bottom:1px solid var(--line-l)}
+.slist button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:6px 24px;width:100%;padding:26px 0;cursor:pointer}
+.slist .n{font-family:var(--serif);font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.1;transition:opacity .5s,transform .9s var(--ease)}
+.slist .d{grid-column:1/-1;max-width:46ch;opacity:.72;font-size:.98rem;display:grid;grid-template-rows:0fr;transition:grid-template-rows .8s var(--ease),opacity .6s}
+.slist .d>span{overflow:hidden}
+.slist button[aria-expanded="true"] .d{grid-template-rows:1fr}
+.slist button[aria-expanded="false"] .d{opacity:0}
+.slist .k{font-family:var(--serif);font-style:italic;font-size:1rem;opacity:.5;align-self:center}
+@media (hover:hover){.slist:hover .n{opacity:.4}.slist button:hover .n{opacity:1;transform:translateX(10px)}}
+.slist button[aria-expanded="true"] .n{opacity:1}
+.slist button:focus-visible{outline:1px solid var(--paper);outline-offset:-2px}
+.spic{grid-column:9/13;position:sticky;top:110px;align-self:start;margin:0}
+.spic .stack{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--canopee-2)}
+.spic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1s var(--ease),transform 1.8s var(--ease)}
+.spic img.on{opacity:1;transform:scale(1)}
+@media (max-width:900px){.svc .head{grid-template-columns:1fr}.svc .head .t-title,.svc .head p{grid-column:auto}.svc .head p{margin-top:24px}.svc .body{grid-template-columns:1fr}.slist,.spic{grid-column:auto}.spic{position:relative;top:0;order:-1;margin-bottom:28px}.spic .stack{aspect-ratio:4/3}}
 
-/* ---------- Vidéo ---------- */
-.film{padding:clamp(90px,12vw,150px) 0;overflow:hidden}
-.film .grid{display:grid;grid-template-columns:1fr minmax(280px,400px) 1fr;gap:clamp(24px,4vw,64px);align-items:center}
-.film .v{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:200px 200px 0 0;background:var(--wassai-3)}
-.film video{width:100%;height:100%;object-fit:cover}
-.film .side{display:flex;flex-direction:column;gap:clamp(16px,2vw,24px)}
-.film .side .ph{aspect-ratio:1}
-.film .txt .h2{font-size:clamp(2rem,3.6vw,3.2rem);margin-bottom:22px}
-.film .txt p{opacity:.82;max-width:34ch;margin:0}
-.film .sound{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:rgba(36,22,29,.75);border:0;border-radius:999px;padding:8px 16px;font-size:.85rem;cursor:pointer}
-@media (max-width:920px){.film .grid{grid-template-columns:1fr}.film .side{display:none}.film .v{max-width:360px;width:100%;margin:0 auto;order:2}.film .txt{order:1}}
+/* ---------- La table ---------- */
+.table{padding:clamp(110px,14vw,200px) 0 clamp(90px,10vw,150px)}
+.table .head{text-align:center;margin-bottom:clamp(70px,9vw,140px)}
+.table .head p{color:var(--muted);margin:22px auto 0;max-width:40ch}
+.scatter{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;row-gap:clamp(40px,6vw,90px);align-items:start}
+.scatter button{all:unset;display:block;cursor:zoom-in;width:100%}
+.scatter button:focus-visible{outline:1px solid var(--laterite);outline-offset:6px}
+.scatter .s1{grid-column:1/6}.scatter .s2{grid-column:7/10;margin-top:140px}.scatter .s3{grid-column:11/13;margin-top:40px}
+.scatter .s4{grid-column:2/4;margin-top:-60px}.scatter .s5{grid-column:5/9}.scatter .s6{grid-column:10/13;margin-top:120px}
+.scatter .s7{grid-column:1/4;margin-top:40px}.scatter .s8{grid-column:5/8;margin-top:-80px}.scatter .s9{grid-column:9/13}
+.scatter .m img{transition:transform 1.6s var(--ease),clip-path 1.6s var(--ease)}
+@media (hover:hover){.scatter button:hover .m.in img{transform:scale(1.04)}}
+@media (max-width:900px){.scatter{grid-template-columns:repeat(6,1fr);row-gap:28px}.scatter .s1{grid-column:1/7}.scatter .s2{grid-column:1/4;margin-top:0}.scatter .s3{grid-column:4/7;margin-top:60px}.scatter .s4{grid-column:1/4;margin-top:0}.scatter .s5{grid-column:4/7;margin-top:0}.scatter .s6{grid-column:1/4;margin-top:-40px}.scatter .s7{grid-column:1/7;margin-top:0}.scatter .s8{grid-column:1/4;margin-top:0}.scatter .s9{grid-column:4/7;margin-top:50px}}
 
-/* ---------- Galerie ---------- */
-.gal{background:var(--porcelaine);color:var(--ink);padding:clamp(90px,12vw,150px) 0}
-.gal .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
-.gal .head p{color:var(--muted);margin:0;max-width:36ch}
-.masonry{columns:3;column-gap:clamp(12px,1.6vw,22px)}
-.masonry button{display:block;width:100%;margin:0 0 clamp(12px,1.6vw,22px);padding:0;border:0;background:var(--porcelaine-2);cursor:zoom-in;break-inside:avoid;overflow:hidden}
-.masonry img{width:100%;height:auto;transition:transform 1.4s var(--ease)}
-.masonry button:hover img{transform:scale(1.045)}
-@media (max-width:920px){.masonry{columns:2}}
-.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:transparent;color:var(--porcelaine)}
-.lb::backdrop{background:rgba(20,12,16,.96)}
-.lb[open]{display:flex;align-items:center;justify-content:center;animation:fin .4s ease}
-@keyframes fin{from{opacity:0}}
-.lb img{max-width:min(92vw,1400px);max-height:84vh;object-fit:contain}
-.lb button{position:fixed;width:52px;height:52px;border-radius:50%;border:1px solid rgba(238,237,232,.4);background:rgba(36,22,29,.6);cursor:pointer;display:grid;place-content:center}
-.lb button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6}
-.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%;margin-top:-26px}.lb .nx{right:18px;top:50%;margin-top:-26px}
-.lb .count{position:fixed;bottom:22px;left:0;right:0;text-align:center;font-size:.9rem;opacity:.7}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference) and (min-width:901px){
+    .px{animation:px linear both;animation-timeline:view();animation-range:cover}
+    @keyframes px{from{translate:0 var(--d,40px)}to{translate:0 calc(var(--d,40px) * -1)}}
+  }
+}
 
-/* ---------- Déroulé ---------- */
-.steps{padding:clamp(90px,12vw,150px) 0}
-.steps .h2{margin-bottom:64px;max-width:14ch}
-.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,48px);counter-reset:s}
-.steps li{counter-increment:s;border-top:1px solid rgba(216,189,95,.35);padding-top:26px}
-.steps li::before{content:counter(s);display:block;font-family:var(--serif);font-style:italic;font-size:3.2rem;line-height:1;color:var(--or);margin-bottom:22px}
-.steps h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;line-height:1.2;margin:0 0 10px}
-.steps p{margin:0;opacity:.8;font-size:1rem}
-@media (max-width:920px){.steps ol{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.steps ol{grid-template-columns:1fr}}
+/* ---------- Film ---------- */
+.film{background:var(--paper-2);padding:clamp(100px,12vw,170px) 0}
+.film .grid{display:grid;grid-template-columns:1fr minmax(260px,380px) 1fr;gap:clamp(24px,5vw,80px);align-items:center}
+.film .l{text-align:right}
+.film .l .t-quote{font-size:clamp(1.5rem,2.6vw,2.3rem)}
+.film .v{aspect-ratio:9/16;overflow:hidden;background:var(--canopee)}
+.film video{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.3)}
+.film .rr p{max-width:30ch;color:var(--muted);margin:0}
+@media (max-width:900px){.film .grid{grid-template-columns:1fr}.film .l{text-align:left}.film .v{max-width:340px;width:100%;margin:0 auto}}
 
-/* ---------- Devis ---------- */
-.devis{position:relative;padding:clamp(90px,12vw,150px) 0;overflow:hidden;background:var(--wassai-2)}
-.devis .grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,110px);align-items:start}
-.devis .intro-t p{opacity:.85;max-width:40ch;margin:24px 0 32px}
-.devis .ph{aspect-ratio:4/3}
-.devis .call{margin-top:28px;font-size:.98rem;opacity:.85}
-.devis .call a{color:var(--or);text-decoration:none;font-weight:500;white-space:nowrap}
-form{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
-.f{display:flex;flex-direction:column;gap:8px}
+/* ---------- Réserver ---------- */
+.book{background:var(--canopee);color:var(--paper);padding:clamp(110px,14vw,190px) 0 clamp(90px,10vw,140px)}
+.book .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.book .a{grid-column:1/6}
+.book .a .t-title{margin-bottom:40px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding:20px 0;border-top:1px solid var(--line-l)}
+.steps li::before{content:counter(s);font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1;grid-row:span 2;opacity:.7}
+.steps b{font-weight:400;font-size:1.02rem}
+.steps span{opacity:.65;font-size:.94rem}
+.book .b{grid-column:7/13}
+form{display:grid;grid-template-columns:1fr 1fr;gap:34px 28px}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
 .f.full{grid-column:1/-1}
-.f label{font-size:.92rem;opacity:.8}
-.f input,.f select,.f textarea{background:transparent;border:0;border-bottom:1px solid rgba(238,237,232,.35);padding:12px 0;font-size:1.08rem;border-radius:0;transition:border-color .3s;width:100%;-webkit-appearance:none;appearance:none}
-.f select{background-image:linear-gradient(45deg,transparent 50%,var(--or) 50%),linear-gradient(135deg,var(--or) 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 6px) 55%;background-size:6px 6px;background-repeat:no-repeat}
-.f select option{background:var(--wassai);color:var(--porcelaine)}
-.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-bottom-color:var(--or)}
-.f textarea{resize:vertical;min-height:90px}
-.f input::-webkit-calendar-picker-indicator{filter:invert(.85)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;position:relative}
-.chips input{position:absolute;opacity:0;pointer-events:none}
-.chips label{opacity:1;padding:10px 18px;border:1px solid rgba(238,237,232,.35);border-radius:999px;cursor:pointer;font-size:.98rem;transition:background-color .3s,color .3s,border-color .3s}
-.chips input:checked+label{background:var(--or);color:var(--wassai);border-color:var(--or)}
-.chips input:focus-visible+label{outline:2px solid var(--or);outline-offset:3px}
-form .send{grid-column:1/-1;display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:8px}
-form .hint{font-size:.9rem;opacity:.65;max-width:34ch;margin:0}
-.err{color:#F2A58E;font-size:.9rem;min-height:1.2em;grid-column:1/-1;margin:-8px 0 0}
-@media (max-width:920px){.devis .grid{grid-template-columns:1fr}.devis .ph{display:none}}
+.f label,.f legend{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7;padding:0}
+.f input,.f textarea{background:transparent;border:0;border-bottom:1px solid var(--line-l);padding:12px 0;font-size:1.1rem;border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .5s;width:100%;min-width:0}
+.f input:focus,.f textarea:focus{outline:none;border-bottom-color:var(--paper)}
+.f input::placeholder,.f textarea::placeholder{color:rgba(239,234,224,.4)}
+.f textarea{resize:vertical;min-height:84px}
+.f input::-webkit-calendar-picker-indicator{filter:invert(.9)}
+fieldset.f{border:0;margin:0;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:10px;position:relative}
+.opts input{position:absolute;opacity:0;pointer-events:none;left:0;top:0}
+.opts label{font-family:var(--serif);font-size:1.25rem;letter-spacing:0;text-transform:none;opacity:.45;cursor:pointer;transition:opacity .4s,border-color .4s;padding:4px 0;border-bottom:1px solid transparent}
+.opts label:hover{opacity:.8}
+.opts input:checked+label{opacity:1;border-bottom-color:currentColor}
+.opts input:focus-visible+label{outline:1px solid var(--paper);outline-offset:4px}
+.send{grid-column:1/-1;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.send button{background:none;color:var(--paper);cursor:pointer}
+.send p{margin:0;font-size:.85rem;opacity:.55;max-width:34ch}
+.err{grid-column:1/-1;margin:-14px 0 0;min-height:1.3em;color:#E8B49A;font-size:.9rem}
+.book .call{margin-top:44px;font-size:.95rem;opacity:.85}
+@media (max-width:900px){.book .grid{grid-template-columns:1fr}.book .a,.book .b{grid-column:auto}.book .b{margin-top:56px}}
 @media (max-width:560px){form{grid-template-columns:1fr}}
 
 /* ---------- Pied ---------- */
-.pied{background:#1A1015;padding:clamp(70px,9vw,110px) 0 40px}
-.pied .top-f{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;align-items:start}
-.pied .logo img{width:72px;height:72px}
-.pied h4{font-family:var(--serif);font-weight:400;font-size:1.15rem;margin:0 0 14px;color:var(--or)}
-.pied p{margin:0 0 6px;opacity:.75;font-size:.95rem}
-.pied a{text-decoration:none}
-.pied a:hover{color:var(--or)}
-.pied .legal{margin-top:64px;padding-top:24px;border-top:1px solid rgba(216,189,95,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.84rem;opacity:.55}
-@media (max-width:920px){.pied .top-f{grid-template-columns:1fr 1fr}}
+.ft{background:var(--paper);padding:clamp(80px,10vw,130px) 0 34px;overflow:hidden}
+.ft .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;font-size:.92rem}
+.ft h4{margin:0 0 14px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400;color:var(--muted)}
+.ft p{margin:0 0 6px}
+.ft .big{font-family:var(--serif);text-transform:uppercase;font-size:clamp(3.4rem,15.4vw,16rem);line-height:.8;letter-spacing:-.01em;text-align:center;margin:clamp(60px,8vw,110px) 0 28px;white-space:nowrap}
+.ft .legal{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
+@media (max-width:900px){.ft .cols{grid-template-columns:1fr 1fr}}
 
 /* ---------- Barre mobile ---------- */
-.mbar{display:none}
-@media (max-width:920px){
-  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(36,22,29,.97);box-shadow:0 -1px 0 rgba(216,189,95,.18);transform:translateY(110%);transition:transform .5s var(--ease)}
-  .mbar.show{transform:none}
-  .mbar a{min-height:50px;font-size:1rem}
-  .pied{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+.mb{display:none}
+@media (max-width:900px){
+  .mb{display:block;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);transition:transform .8s var(--ease)}
+  .mb.show{transform:none}
+  .mb a{display:flex;justify-content:center;align-items:center;background:var(--canopee);color:var(--paper);min-height:54px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase}
+  .ft{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 }
 
-/* ---------- Apparitions ---------- */
-.js [data-r]{opacity:0;transform:translateY(26px);transition:opacity 1.1s ease,transform 1.1s var(--ease)}
-.js [data-r].in{opacity:1;transform:none}
-.js [data-r="2"]{transition-delay:.12s}.js [data-r="3"]{transition-delay:.24s}
-.js .ph[data-w]{clip-path:inset(100% 0 0 0);transition:clip-path 1.4s var(--ease)}
-.js .ph[data-w] img{transform:scale(1.2);transition:transform 2s var(--ease)}
-.js .ph[data-w].in{clip-path:inset(0 0 0 0)}
-.js .ph[data-w].in img{transform:scale(1)}
-.lang-swap main,.lang-swap .top nav{transition:opacity .25s ease;opacity:.25}
+/* ---------- Visionneuse ---------- */
+.lb{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:var(--paper);color:var(--ink)}
+.lb::backdrop{background:var(--paper)}
+.lb[open]{display:grid;grid-template-rows:auto 1fr auto;animation:fin .6s var(--ease)}
+@keyframes fin{from{opacity:0}}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(20px,4vw,64px)}
+.lb .bar button,.lb .nav button{background:none;border:0;cursor:pointer;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding:12px 0}
+.lb .stage{display:grid;place-items:center;min-height:0;padding:0 clamp(20px,4vw,64px)}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb .nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(20px,4vw,64px) 22px}
+.lb .nav p{margin:0;font-size:.85rem;color:var(--muted);text-align:center;flex:1}
+
+/* ---------- Apparitions : conteneur observé, image animée à l'intérieur ---------- */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity 1.4s var(--ease),transform 1.4s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}
+.js .mv img{clip-path:inset(0 0 100% 0);transform:scale(1.15);transition:clip-path 1.6s var(--ease),transform 2.2s var(--ease)}
+.js .mv.in img{clip-path:inset(0 0 0 0);transform:scale(1)}
+main{transition:opacity .4s ease}
+.lang-swap main{opacity:.15}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}
-  .js [data-r]{opacity:1;transform:none}
-  .js .ph[data-w]{clip-path:none}.js .ph[data-w] img{transform:none}
-  .hero h1 .l>span,.hero .fade{transform:none;opacity:1}
-  .hero .bg img{transform:none;opacity:1}
+  .js .rv{opacity:1;transform:none}.js .mv img{clip-path:none;transform:none}
+  .hero .name .w>span,.hero nav a,.hero .ambient{transform:none;opacity:1}
+  .intro-screen{display:none}
 }
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">Aller au contenu</a>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29z"/></symbol>
-  <symbol id="chev-l" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
-  <symbol id="chev-r" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
-  <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-</svg>
+<div class="intro-screen" aria-hidden="true"><i class="logo-m"></i><span>Antoine Zulemaro</span></div>
 
-<header class="top" id="top">
+<header class="hd" id="hd">
   <div class="wrap">
-    <a class="logo" href="#main" aria-label="AZ Traiteur"><img src="img/logo.png" alt="" width="50" height="50"><span>AZ Traiteur<small>Chef Antoine Zulemaro</small></span></a>
-    <nav aria-label="Navigation principale" data-t-aria="navMain">
-      <a href="#chef" data-t="nav.chef">Le chef</a>
-      <a href="#prestations" data-t="nav.services">Prestations</a>
-      <a href="#galerie" data-t="nav.gallery">Créations</a>
-      <a href="#deroule" data-t="nav.steps">Déroulé</a>
-    </nav>
-    <div class="right">
-      <div class="langs" role="group" aria-label="Langue">
-        <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button><button type="button" data-lang="es" aria-pressed="false" lang="es">ES</button><button type="button" data-lang="pt" aria-pressed="false" lang="pt">PT</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="ov"><i></i><span class="t-cap" data-t="menu">Menu</span></button>
+    <a class="home" href="#top" aria-label="Antoine Zulemaro"><i class="logo-m"></i></a>
+    <div class="r">
+      <div class="lang" id="lang">
+        <button type="button" class="t-cap" aria-haspopup="true" aria-expanded="false" id="langBtn">FR</button>
+        <ul>
+          <li><button type="button" data-lang="fr" lang="fr">Français</button></li>
+          <li><button type="button" data-lang="en" lang="en">English</button></li>
+          <li><button type="button" data-lang="es" lang="es">Español</button></li>
+          <li><button type="button" data-lang="pt" lang="pt">Português</button></li>
+        </ul>
       </div>
-      <a class="btn btn-or" href="#devis" data-t="cta.quote">Demander un devis</a>
-      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span></span><span></span></button>
+      <a class="lk" href="#reserver" data-t="book">Réserver le chef</a>
     </div>
   </div>
 </header>
 
-<div class="mnav" id="mnav">
-  <ul>
-    <li><a href="#chef"><span data-t="nav.chef">Le chef</span></a></li>
-    <li><a href="#prestations"><span data-t="nav.services">Prestations</span></a></li>
-    <li><a href="#galerie"><span data-t="nav.gallery">Créations</span></a></li>
-    <li><a href="#deroule"><span data-t="nav.steps">Déroulé</span></a></li>
-    <li><a href="#devis"><span data-t="cta.quote">Demander un devis</span></a></li>
-  </ul>
-  <div class="foot">
-    <div class="langs" role="group" aria-label="Langue">
-      <button type="button" data-lang="fr" aria-pressed="true" lang="fr">Français</button><button type="button" data-lang="en" aria-pressed="false" lang="en">English</button><button type="button" data-lang="es" aria-pressed="false" lang="es">Español</button><button type="button" data-lang="pt" aria-pressed="false" lang="pt">Português</button>
+<div class="ov" id="ov">
+  <div class="links">
+    <ol>
+      <li><a href="#chef" data-pic="0" data-t="nav.chef">Le chef</a></li>
+      <li><a href="#prestations" data-pic="1" data-t="nav.svc">Les prestations</a></li>
+      <li><a href="#table" data-pic="2" data-t="nav.table">La table</a></li>
+      <li><a href="#reserver" data-pic="3" data-t="book">Réserver le chef</a></li>
+    </ol>
+    <div class="meta">
+      <button type="button" data-lang="fr" lang="fr">Français</button><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button><button type="button" data-lang="pt" lang="pt">Português</button>
+      <a class="ul" href="https://wa.me/594694499594" target="_blank" rel="noopener">WhatsApp</a>
     </div>
-    <a class="btn btn-or" href="https://wa.me/594694499594" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span data-t="cta.wa">Écrire sur WhatsApp</span></a>
+  </div>
+  <div class="pic" aria-hidden="true">
+    <img class="on" src="img/chef-cuisine.jpg" alt="" loading="lazy"><img src="img/cuilleres.jpg" alt="" loading="lazy"><img src="img/carpaccio.jpg" alt="" loading="lazy"><img src="img/chef-portrait.jpg" alt="" loading="lazy">
   </div>
 </div>
 
 <main id="main">
-<section class="hero">
-  <div class="bg"><img src="img/dessert.jpg" alt="" fetchpriority="high"></div>
-  <div class="wrap">
-    <h1 data-t="hero.title"><span class="l"><span>La cuisine</span></span><span class="l"><span>du chef Zulemaro,</span></span><span class="l"><span>à votre table</span></span></h1>
-    <div class="fade">
-      <p class="lead" data-t="hero.lead">Cocktails dînatoires, buffets et dîners privés, cuisinés avec les produits de Guyane. En villa, sur un yacht ou dans vos locaux.</p>
-      <div class="actions">
-        <a class="btn btn-or" href="#devis" data-t="cta.quote">Demander un devis</a>
-        <a class="btn btn-ghost" href="#galerie" data-t="hero.see">Voir ses créations</a>
-      </div>
-    </div>
-  </div>
-  <p class="sign fade"><b>Antoine Zulemaro</b><span data-t="hero.sign">Chef, membre des Toques Françaises</span></p>
+<section class="hero" id="top">
+  <div class="bg"><img src="img/dessert.jpg" alt="Dessert aux feuilles croustillantes caramélisées, création du chef" fetchpriority="high"></div>
+  <p class="ambient" id="ambient"></p>
+  <h1 class="name"><small class="w"><span>Antoine</span></small><b class="w"><span>Zulemaro</span></b></h1>
+  <nav aria-label="Accès rapide"><div class="wrap">
+    <a class="ul" href="#chef" data-t="nav.chef">Le chef</a>
+    <a class="ul" href="#prestations" data-t="nav.svc">Les prestations</a>
+    <a class="ul" href="#reserver" data-t="book">Réserver le chef</a>
+  </div></nav>
 </section>
 
-<section class="intro" aria-labelledby="intro-t">
+<section class="manif" aria-label="Manifeste">
   <div class="wrap">
-    <p class="statement" id="intro-t" data-r data-t="intro.statement">Chaque prestation commence par une conversation : vos invités, votre lieu, l’occasion. Le chef compose ensuite <em>un menu qui n’existe que pour votre événement.</em></p>
-    <div class="row">
-      <div class="p1"><figure class="ph" data-w><img src="img/tour.jpg" alt="Bouchée en étage dressée sur une assiette verte" loading="lazy"></figure></div>
-      <div class="p2"><figure class="ph" data-w><img src="img/millefeuille.jpg" alt="Assiettes de millefeuille alignées avant le service" loading="lazy"></figure></div>
+    <p class="t-quote q rv" data-t="quote">« La cuisine est un art qui se partage. Chaque saveur est une invitation à découvrir et savourer. »</p>
+    <span class="by t-cap rv d1">Antoine Zulemaro</span>
+    <div class="float">
+      <figure class="m r-34 f1 mv px" style="--d:30px"><img src="img/tour.jpg" alt="Bouchée en étage sur assiette verte" loading="lazy"></figure>
+      <figure class="m r-23 f2 mv px" style="--d:70px"><img src="img/millefeuille.jpg" alt="Millefeuilles dressés pour le service" loading="lazy"></figure>
       <div class="txt">
-        <p data-r data-t="intro.p1">Des produits d’ici, travaillés avec un savoir-faire gastronomique.</p>
-        <p data-r="2" data-t="intro.p2">Poissons, fruits, racines et épices de Guyane : le chef part de ce que le pays offre de meilleur et le présente avec soin, de la bouchée de cocktail à l’assiette de dîner.</p>
+        <p class="rv" data-t="manif.p1">Des produits de Guyane, un savoir-faire gastronomique.</p>
+        <p class="rv d1" data-t="manif.p2">Réception privée, entreprise, villa ou yacht : chaque table reçoit un menu écrit pour elle, de la première bouchée au dessert.</p>
       </div>
     </div>
   </div>
@@ -359,16 +367,13 @@ form .hint{font-size:.9rem;opacity:.65;max-width:34ch;margin:0}
 
 <section class="chef" id="chef" aria-labelledby="chef-t">
   <div class="wrap grid">
-    <figure class="ph" data-w><img src="img/chef-cuisine.jpg" alt="Le chef Antoine Zulemaro découpe une mangue en cuisine" loading="lazy"></figure>
-    <div>
-      <h2 class="h2" id="chef-t" data-r>Antoine Zulemaro</h2>
-      <p class="role" data-r data-t="chef.role">Chef, fondateur d’AZ Traiteur</p>
-      <p data-r data-t="chef.p1">Chef guyanais, Antoine Zulemaro a fondé AZ Traiteur en 2021 à Rémire-Montjoly. Il cuisine pour des réceptions privées, des entreprises et des événements en Guyane.</p>
-      <p data-r data-t="chef.p2">Il a été intronisé aux Toques Françaises, association de chefs engagés pour la gastronomie française et la transmission du métier.</p>
-      <blockquote data-r>
-        <span data-t="chef.quote">« La cuisine est un art qui se partage. Chaque saveur est une invitation à découvrir et savourer. »</span>
-        <footer>Antoine Zulemaro</footer>
-      </blockquote>
+    <figure class="m r-45 p mv"><img src="img/chef-cuisine-large.jpg" alt="Le chef Antoine Zulemaro découpe une mangue en cuisine" loading="lazy" style="object-position:30% 50%"></figure>
+    <div class="t">
+      <span class="t-cap rv" data-t="nav.chef">Le chef</span>
+      <h2 class="t-title rv" id="chef-t" data-t="chef.title">Un chef guyanais, une cuisine de son pays</h2>
+      <p class="rv" data-t="chef.p1">Antoine Zulemaro a fondé AZ Traiteur en 2021 à Rémire-Montjoly. Il cuisine pour des réceptions privées, des entreprises et des événements en Guyane.</p>
+      <p class="rv d1" data-t="chef.p2">Intronisé aux Toques Françaises, il défend une gastronomie exigeante, nourrie par les produits et les saveurs de la Guyane.</p>
+      <a class="lk rv d2" href="#reserver" data-t="chef.cta">Écrire au chef</a>
     </div>
   </div>
 </section>
@@ -376,293 +381,290 @@ form .hint{font-size:.9rem;opacity:.65;max-width:34ch;margin:0}
 <section class="svc" id="prestations" aria-labelledby="svc-t">
   <div class="wrap">
     <div class="head">
-      <h2 class="h2" id="svc-t" data-r data-t="svc.title">Ce que le chef prépare pour vous</h2>
-      <p data-r="2" data-t="svc.intro">Tout est sur mesure : le menu, les quantités, le service. Voici les formats les plus demandés.</p>
+      <h2 class="t-title rv" id="svc-t" data-t="nav.svc">Les prestations</h2>
+      <p class="rv d1" data-t="svc.intro">Chaque événement reçoit un menu écrit pour lui. Voici les formats que le chef propose le plus souvent.</p>
     </div>
-    <ul class="slist" id="slist">
-      <li data-img="0"><div class="row"><div class="thumb"><img src="img/cuilleres.jpg" alt="" loading="lazy"></div><h3 data-t="s1.t">Cocktails dînatoires</h3><p data-t="s1.d">Bouchées et verrines servies au plateau, pour recevoir debout et faire circuler vos invités.</p></div></li>
-      <li data-img="1"><div class="row"><div class="thumb"><img src="img/pates.jpg" alt="" loading="lazy"></div><h3 data-t="s2.t">Buffets</h3><p data-t="s2.d">Des tables dressées et généreuses pour les mariages, anniversaires et grandes réceptions.</p></div></li>
-      <li data-img="2"><div class="row"><div class="thumb"><img src="img/coquille.jpg" alt="" loading="lazy"></div><h3 data-t="s3.t">Dîners privés</h3><p data-t="s3.d">Le chef cuisine chez vous et sert à l’assiette, pour quelques convives ou une grande tablée.</p></div></li>
-      <li data-img="3"><div class="row"><div class="thumb"><img src="img/dressage.jpg" alt="" loading="lazy"></div><h3 data-t="s4.t">Événements d’entreprise</h3><p data-t="s4.d">Séminaires, inaugurations, soirées clients : une cuisine à la hauteur de votre image.</p></div></li>
-      <li data-img="4"><div class="row"><div class="thumb"><img src="img/mangue.jpg" alt="" loading="lazy"></div><h3 data-t="s5.t">Villa et yacht</h3><p data-t="s5.d">Une prestation complète là où vous recevez, sur votre lieu de séjour comme à bord.</p></div></li>
-      <li data-img="5"><div class="row"><div class="thumb"><img src="img/carpaccio.jpg" alt="" loading="lazy"></div><h3 data-t="s6.t">Concepts sur mesure</h3><p data-t="s6.d">Un thème, une couleur, un produit : le chef imagine un menu exclusif autour de votre idée.</p></div></li>
-    </ul>
+    <div class="body">
+      <ul class="slist" id="slist">
+        <li><button type="button" aria-expanded="true" data-i="0"><span class="n" data-t="s1.t">Cocktails dînatoires</span><span class="k">i</span><span class="d"><span data-t="s1.d">Bouchées servies au plateau, pour recevoir debout et laisser vos invités circuler.</span></span></button></li>
+        <li><button type="button" aria-expanded="false" data-i="1"><span class="n" data-t="s2.t">Buffets</span><span class="k">ii</span><span class="d"><span data-t="s2.d">Des tables généreuses pour les mariages, les anniversaires et les grandes réceptions.</span></span></button></li>
+        <li><button type="button" aria-expanded="false" data-i="2"><span class="n" data-t="s3.t">Dîners privés</span><span class="k">iii</span><span class="d"><span data-t="s3.d">Le chef cuisine chez vous et sert à l’assiette, pour quelques convives ou une grande tablée.</span></span></button></li>
+        <li><button type="button" aria-expanded="false" data-i="3"><span class="n" data-t="s4.t">Événements d’entreprise</span><span class="k">iv</span><span class="d"><span data-t="s4.d">Séminaires, inaugurations, soirées clients : une cuisine à la hauteur de votre image.</span></span></button></li>
+        <li><button type="button" aria-expanded="false" data-i="4"><span class="n" data-t="s5.t">Villa et yacht</span><span class="k">v</span><span class="d"><span data-t="s5.d">Une prestation complète là où vous recevez, sur votre lieu de séjour comme à bord.</span></span></button></li>
+        <li><button type="button" aria-expanded="false" data-i="5"><span class="n" data-t="s6.t">Concepts sur mesure</span><span class="k">vi</span><span class="d"><span data-t="s6.d">Un thème, une couleur, un produit : le chef imagine un menu exclusif autour de votre idée.</span></span></button></li>
+      </ul>
+      <figure class="spic" aria-hidden="true">
+        <div class="stack"><img class="on" src="img/cuilleres.jpg" alt="" loading="lazy"><img src="img/pates.jpg" alt="" loading="lazy"><img src="img/coquille.jpg" alt="" loading="lazy"><img src="img/dressage.jpg" alt="" loading="lazy"><img src="img/mangue.jpg" alt="" loading="lazy"><img src="img/carpaccio.jpg" alt="" loading="lazy"></div>
+      </figure>
+    </div>
   </div>
-  <div class="float" id="float" aria-hidden="true">
-    <img src="img/cuilleres.jpg" alt=""><img src="img/pates.jpg" alt=""><img src="img/coquille.jpg" alt=""><img src="img/dressage.jpg" alt=""><img src="img/mangue.jpg" alt=""><img src="img/carpaccio.jpg" alt="">
+</section>
+
+<section class="table" id="table" aria-labelledby="table-t">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="t-title rv" id="table-t" data-t="nav.table">La table</h2>
+      <p class="rv d1" data-t="table.text">Quelques assiettes du chef, photographiées pendant ses prestations.</p>
+    </div>
+    <div class="scatter" id="scatter">
+      <button type="button" class="s1"><figure class="m r-32 mv"><img src="img/carpaccio.jpg" alt="Carpaccio, légumes grillés et fleurs" loading="lazy"></figure></button>
+      <button type="button" class="s2 px" style="--d:60px"><figure class="m r-23 mv"><img src="img/assiette-verte.jpg" alt="Poisson snacké, salade et perles, sur céramique verte" loading="lazy"></figure></button>
+      <button type="button" class="s3 px" style="--d:30px"><figure class="m r-34 mv"><img src="img/coquille.jpg" alt="Bouchée nacrée sur ardoise" loading="lazy"></figure></button>
+      <button type="button" class="s4 px" style="--d:80px"><figure class="m r-11 mv"><img src="img/magret.jpg" alt="Viande rosée sur sauce crémeuse" loading="lazy"></figure></button>
+      <button type="button" class="s5"><figure class="m r-23 mv"><img src="img/pates.jpg" alt="Pâtes roulées, viande et champignons" loading="lazy"></figure></button>
+      <button type="button" class="s6 px" style="--d:50px"><figure class="m r-34 mv"><img src="img/mangue.jpg" alt="Assiette à la mangue sur céramique bleue" loading="lazy"></figure></button>
+      <button type="button" class="s7 px" style="--d:40px"><figure class="m r-32 mv"><img src="img/poisson.jpg" alt="Poisson frit, sauce et citron vert" loading="lazy"></figure></button>
+      <button type="button" class="s8 px" style="--d:70px"><figure class="m r-23 mv"><img src="img/cuilleres.jpg" alt="Bouchées servies en cuillères noires" loading="lazy"></figure></button>
+      <button type="button" class="s9"><figure class="m r-32 mv"><img src="img/dressage.jpg" alt="Dressage des bouchées en cuisine" loading="lazy"></figure></button>
+    </div>
   </div>
 </section>
 
 <section class="film" aria-labelledby="film-t">
   <div class="wrap grid">
-    <div class="side"><figure class="ph" data-w><img src="img/thon.jpg" alt="Assiette de thon et légumes sur céramique verte" loading="lazy"></figure></div>
-    <div class="v" data-r>
-      <video id="vid" src="img/buffet.mp4" poster="img/buffet.jpg" muted loop playsinline preload="none" aria-label="Le service d’un buffet AZ Traiteur pendant un événement"></video>
-    </div>
-    <div class="txt">
-      <h2 class="h2" id="film-t" data-r data-t="film.title">Un buffet AZ, vu de l’intérieur</h2>
-      <p data-r="2" data-t="film.text">Dressage, service, premières bouchées : quelques secondes filmées pendant un événement.</p>
-    </div>
+    <div class="l"><p class="t-quote rv" id="film-t" data-t="film.title">Le buffet, en mouvement.</p></div>
+    <div class="v rv"><video id="vid" src="img/buffet.mp4" poster="img/buffet.jpg" muted loop playsinline preload="none" aria-label="Service d’un buffet AZ Traiteur pendant un événement"></video></div>
+    <div class="rr"><p class="rv d1" data-t="film.text">Quelques secondes filmées pendant un événement : le dressage, le service, les premières bouchées.</p></div>
   </div>
 </section>
 
-<section class="gal" id="galerie" aria-labelledby="gal-t">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="h2" id="gal-t" data-r data-t="gal.title">Dans l’assiette</h2>
-      <p data-r="2" data-t="gal.text">Quelques créations du chef, photographiées lors de ses prestations. Touchez une photo pour l’agrandir.</p>
-    </div>
-    <div class="masonry" id="masonry">
-      <button type="button"><img src="img/carpaccio.jpg" alt="Carpaccio, légumes grillés et fleurs comestibles" loading="lazy" width="1600" height="1068"></button>
-      <button type="button"><img src="img/assiette-verte.jpg" alt="Poisson snacké, salade et perles, sur assiette verte" loading="lazy" width="1100" height="1650"></button>
-      <button type="button"><img src="img/dessert.jpg" alt="Dessert aux feuilles croustillantes caramélisées" loading="lazy" width="1600" height="1068"></button>
-      <button type="button"><img src="img/coquille.jpg" alt="Bouchée nacrée posée sur une ardoise" loading="lazy" width="1100" height="1650"></button>
-      <button type="button"><img src="img/magret.jpg" alt="Viande rosée tranchée sur une sauce crémeuse" loading="lazy" width="1100" height="1100"></button>
-      <button type="button"><img src="img/pates.jpg" alt="Pâtes roulées, viande et champignons" loading="lazy" width="1100" height="1650"></button>
-      <button type="button"><img src="img/poisson.jpg" alt="Poisson frit, sauce et citron vert" loading="lazy" width="1600" height="1068"></button>
-      <button type="button"><img src="img/mangue.jpg" alt="Assiette à la mangue sur céramique bleue" loading="lazy" width="1100" height="1650"></button>
-      <button type="button"><img src="img/cuilleres-large.jpg" alt="Bouchées servies en cuillères noires" loading="lazy" width="1600" height="1068"></button>
-      <button type="button"><img src="img/millefeuille.jpg" alt="Millefeuilles dressés pour le service" loading="lazy" width="1100" height="1650"></button>
-      <button type="button"><img src="img/dressage.jpg" alt="Dressage des bouchées en cuisine" loading="lazy" width="1600" height="1068"></button>
-      <button type="button"><img src="img/tour.jpg" alt="Bouchée en étage sur assiette verte" loading="lazy" width="1100" height="1650"></button>
-    </div>
-  </div>
-  <dialog class="lb" id="lb" aria-label="Photo agrandie">
-    <img id="lbimg" src="" alt="">
-    <button class="pv" type="button" id="lbp" aria-label="Photo précédente"><svg><use href="#chev-l"/></svg></button>
-    <button class="nx" type="button" id="lbn" aria-label="Photo suivante"><svg><use href="#chev-r"/></svg></button>
-    <button class="x" type="button" id="lbx" aria-label="Fermer"><svg><use href="#cross"/></svg></button>
-    <p class="count" id="lbc"></p>
-  </dialog>
-</section>
-
-<section class="steps" id="deroule" aria-labelledby="steps-t">
-  <div class="wrap">
-    <h2 class="h2" id="steps-t" data-r data-t="steps.title">Comment ça se passe</h2>
-    <ol>
-      <li data-r><h3 data-t="st1.t">Vous écrivez</h3><p data-t="st1.d">La date, le lieu, le nombre d’invités et le type d’événement, par WhatsApp ou avec le formulaire.</p></li>
-      <li data-r="2"><h3 data-t="st2.t">Le chef vous propose un menu</h3><p data-t="st2.d">Il revient vers vous avec une proposition et un devis détaillé.</p></li>
-      <li data-r="3"><h3 data-t="st3.t">Vous ajustez</h3><p data-t="st3.d">Plats, quantités, service : on adapte jusqu’à ce que tout vous convienne.</p></li>
-      <li data-r="3"><h3 data-t="st4.t">Le jour J</h3><p data-t="st4.d">Le chef prend tout en charge, de la cuisine au service. Vous profitez de vos invités.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="devis" id="devis" aria-labelledby="devis-t">
+<section class="book" id="reserver" aria-labelledby="book-t">
   <div class="wrap grid">
-    <div class="intro-t">
-      <h2 class="h2" id="devis-t" data-r data-t="devis.title">Parlons de votre événement</h2>
-      <p data-r data-t="devis.text">Remplissez ces quelques champs : votre demande s’ouvre dans WhatsApp, déjà rédigée, il ne reste qu’à l’envoyer au chef.</p>
-      <figure class="ph" data-w><img src="img/chef-portrait.jpg" alt="Le chef Antoine Zulemaro en veste noire" loading="lazy"></figure>
+    <div class="a">
+      <h2 class="t-title rv" id="book-t" data-t="book">Réserver le chef</h2>
+      <ol class="steps">
+        <li class="rv"><b data-t="st1.t">Vous décrivez votre événement</b><span data-t="st1.d">Date, lieu, nombre d’invités.</span></li>
+        <li class="rv d1"><b data-t="st2.t">Le chef compose un menu</b><span data-t="st2.d">Proposition et devis détaillé.</span></li>
+        <li class="rv d1"><b data-t="st3.t">Vous l’ajustez ensemble</b><span data-t="st3.d">Plats, quantités, service.</span></li>
+        <li class="rv d2"><b data-t="st4.t">Le jour venu</b><span data-t="st4.d">Le chef s’occupe de tout, vous recevez.</span></li>
+      </ol>
     </div>
-    <div>
+    <div class="b">
       <form id="form" novalidate>
-        <fieldset class="f full" style="border:0;padding:0;margin:0">
-          <legend style="font-size:.92rem;opacity:.8;margin-bottom:12px;padding:0" data-t="f.type">Type d’événement</legend>
-          <div class="chips">
-            <input type="radio" name="type" id="t1" value="s1.t" checked><label for="t1" data-t="s1.t">Cocktails dînatoires</label>
-            <input type="radio" name="type" id="t2" value="s2.t"><label for="t2" data-t="s2.t">Buffets</label>
-            <input type="radio" name="type" id="t3" value="s3.t"><label for="t3" data-t="s3.t">Dîners privés</label>
-            <input type="radio" name="type" id="t4" value="s4.t"><label for="t4" data-t="s4.t">Événements d’entreprise</label>
-            <input type="radio" name="type" id="t5" value="f.other"><label for="t5" data-t="f.other">Autre</label>
+        <fieldset class="f full">
+          <legend data-t="f.type">Votre événement</legend>
+          <div class="opts">
+            <input type="radio" name="type" id="o1" value="s1.t" checked><label for="o1" data-t="s1.t">Cocktails dînatoires</label>
+            <input type="radio" name="type" id="o2" value="s2.t"><label for="o2" data-t="s2.t">Buffets</label>
+            <input type="radio" name="type" id="o3" value="s3.t"><label for="o3" data-t="s3.t">Dîners privés</label>
+            <input type="radio" name="type" id="o4" value="s4.t"><label for="o4" data-t="s4.t">Événements d’entreprise</label>
+            <input type="radio" name="type" id="o5" value="f.other"><label for="o5" data-t="f.other">Autre</label>
           </div>
         </fieldset>
         <div class="f"><label for="date" data-t="f.date">Date</label><input type="date" id="date" name="date"></div>
-        <div class="f"><label for="guests" data-t="f.guests">Nombre d’invités</label><input type="number" id="guests" name="guests" min="1" inputmode="numeric"></div>
-        <div class="f full"><label for="place" data-t="f.place">Lieu</label><input type="text" id="place" name="place" autocomplete="address-level2" data-tp="f.placeH" placeholder="Cayenne, Kourou, Rémire-Montjoly…"></div>
-        <div class="f full"><label for="msg" data-t="f.msg">Précisions (facultatif)</label><textarea id="msg" name="msg" data-tp="f.msgH" placeholder="Thème, régime alimentaire, budget, horaires…"></textarea></div>
+        <div class="f"><label for="guests" data-t="f.guests">Invités</label><input type="number" id="guests" name="guests" min="1" inputmode="numeric"></div>
+        <div class="f full"><label for="place" data-t="f.place">Lieu</label><input type="text" id="place" name="place" data-tp="f.placeH" placeholder="Cayenne, Kourou, Rémire-Montjoly…"></div>
+        <div class="f full"><label for="msg" data-t="f.msg">Précisions</label><textarea id="msg" name="msg" data-tp="f.msgH" placeholder="Thème, régime alimentaire, horaires…"></textarea></div>
         <p class="err" id="err" role="alert"></p>
         <div class="send">
-          <button class="btn btn-or" type="submit"><svg class="i"><use href="#wa"/></svg><span data-t="f.send">Envoyer sur WhatsApp</span></button>
-          <p class="hint" data-t="f.hint">Rien n’est envoyé sans votre accord : WhatsApp s’ouvre avec le message prêt.</p>
+          <button class="lk on-dark" type="submit" data-t="f.send">Envoyer au chef</button>
+          <p data-t="f.hint">Votre demande s’ouvre dans WhatsApp, déjà rédigée. Rien ne part sans votre accord.</p>
         </div>
       </form>
-      <p class="call"><span data-t="f.call">Vous préférez appeler ?</span> <a href="tel:+594694499594">0694 49 95 94</a></p>
+      <p class="call"><span data-t="f.call">Ou par téléphone :</span> <a class="ul" href="tel:+594694499594">0694 49 95 94</a></p>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="pied">
+<footer class="ft">
   <div class="wrap">
-    <div class="top-f">
-      <div><a class="logo" href="#main" aria-label="AZ Traiteur"><img src="img/logo.png" alt="" width="72" height="72"></a><p style="margin-top:18px" data-t="foot.tag">Traiteur et chef à domicile en Guyane.</p></div>
-      <div><h4 data-t="foot.services">Prestations</h4><p data-t="s1.t">Cocktails dînatoires</p><p data-t="s2.t">Buffets</p><p data-t="s3.t">Dîners privés</p><p data-t="s4.t">Événements d’entreprise</p></div>
-      <div><h4 data-t="foot.contact">Contact</h4><p><a href="https://wa.me/594694499594" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="tel:+594694499594">0694 49 95 94</a></p></div>
-      <div><h4 data-t="foot.where">Où</h4><p>Rémire-Montjoly</p><p data-t="foot.area">Déplacements dans toute la Guyane</p></div>
+    <div class="cols">
+      <div><h4>AZ Traiteur</h4><p data-t="ft.tag">Chef traiteur et chef à domicile en Guyane.</p></div>
+      <div><h4 data-t="nav.svc">Les prestations</h4><p data-t="s1.t">Cocktails dînatoires</p><p data-t="s2.t">Buffets</p><p data-t="s3.t">Dîners privés</p></div>
+      <div><h4 data-t="ft.contact">Contact</h4><p><a class="ul" href="https://wa.me/594694499594" target="_blank" rel="noopener">WhatsApp</a></p><p><a class="ul" href="tel:+594694499594">0694 49 95 94</a></p></div>
+      <div><h4 data-t="ft.where">Adresse</h4><p>Rémire-Montjoly</p><p>Guyane</p></div>
     </div>
-    <div class="legal"><p>AZ Traiteur, SIREN 895 401 933. <span data-t="foot.legal">Mentions légales</span></p><p data-t="foot.credit">Maquette proposée par Ponti’Com</p></div>
+    <p class="big" aria-hidden="true">Zulemaro</p>
+    <div class="legal"><p>AZ Traiteur, SIREN 895 401 933. <span data-t="ft.legal">Mentions légales</span></p><p data-t="ft.credit">Maquette proposée par Ponti’Com</p></div>
   </div>
 </footer>
 
-<div class="mbar" id="mbar">
-  <a class="btn btn-ghost" href="https://wa.me/594694499594" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>WhatsApp</a>
-  <a class="btn btn-or" href="#devis" data-t="m.quote">Devis</a>
-</div>
+<div class="mb" id="mb"><a href="#reserver" data-t="book">Réserver le chef</a></div>
 
+<dialog class="lb" id="lb" aria-label="Photo agrandie">
+  <div class="bar"><span class="t-cap" id="lbc"></span><button type="button" id="lbx" data-t="close">Fermer</button></div>
+  <div class="stage"><img id="lbimg" src="" alt=""></div>
+  <div class="nav"><button type="button" id="lbp" data-t="prev">Précédente</button><p id="lbt"></p><button type="button" id="lbn" data-t="next">Suivante</button></div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-document.documentElement.classList.add('js');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const WA='594694499594';
 
-/* ---------- Traductions ---------- */
 const T={
-fr:{_title:"Chef Antoine Zulemaro, AZ Traiteur en Guyane",skip:"Aller au contenu","nav.chef":"Le chef","nav.services":"Prestations","nav.gallery":"Créations","nav.steps":"Déroulé","cta.quote":"Demander un devis","cta.wa":"Écrire sur WhatsApp",
-"hero.title":'<span class="l"><span>La cuisine</span></span><span class="l"><span>du chef Zulemaro,</span></span><span class="l"><span>à votre table</span></span>',"hero.lead":"Cocktails dînatoires, buffets et dîners privés, cuisinés avec les produits de Guyane. En villa, sur un yacht ou dans vos locaux.","hero.see":"Voir ses créations","hero.sign":"Chef, membre des Toques Françaises",
-"intro.statement":"Chaque prestation commence par une conversation : vos invités, votre lieu, l’occasion. Le chef compose ensuite <em>un menu qui n’existe que pour votre événement.</em>","intro.p1":"Des produits d’ici, travaillés avec un savoir-faire gastronomique.","intro.p2":"Poissons, fruits, racines et épices de Guyane : le chef part de ce que le pays offre de meilleur et le présente avec soin, de la bouchée de cocktail à l’assiette de dîner.",
-"chef.role":"Chef, fondateur d’AZ Traiteur","chef.p1":"Chef guyanais, Antoine Zulemaro a fondé AZ Traiteur en 2021 à Rémire-Montjoly. Il cuisine pour des réceptions privées, des entreprises et des événements en Guyane.","chef.p2":"Il a été intronisé aux Toques Françaises, association de chefs engagés pour la gastronomie française et la transmission du métier.","chef.quote":"« La cuisine est un art qui se partage. Chaque saveur est une invitation à découvrir et savourer. »",
-"svc.title":"Ce que le chef prépare pour vous","svc.intro":"Tout est sur mesure : le menu, les quantités, le service. Voici les formats les plus demandés.",
-"s1.t":"Cocktails dînatoires","s1.d":"Bouchées et verrines servies au plateau, pour recevoir debout et faire circuler vos invités.","s2.t":"Buffets","s2.d":"Des tables dressées et généreuses pour les mariages, anniversaires et grandes réceptions.","s3.t":"Dîners privés","s3.d":"Le chef cuisine chez vous et sert à l’assiette, pour quelques convives ou une grande tablée.","s4.t":"Événements d’entreprise","s4.d":"Séminaires, inaugurations, soirées clients : une cuisine à la hauteur de votre image.","s5.t":"Villa et yacht","s5.d":"Une prestation complète là où vous recevez, sur votre lieu de séjour comme à bord.","s6.t":"Concepts sur mesure","s6.d":"Un thème, une couleur, un produit : le chef imagine un menu exclusif autour de votre idée.",
-"film.title":"Un buffet AZ, vu de l’intérieur","film.text":"Dressage, service, premières bouchées : quelques secondes filmées pendant un événement.",
-"gal.title":"Dans l’assiette","gal.text":"Quelques créations du chef, photographiées lors de ses prestations. Touchez une photo pour l’agrandir.",
-"steps.title":"Comment ça se passe","st1.t":"Vous écrivez","st1.d":"La date, le lieu, le nombre d’invités et le type d’événement, par WhatsApp ou avec le formulaire.","st2.t":"Le chef vous propose un menu","st2.d":"Il revient vers vous avec une proposition et un devis détaillé.","st3.t":"Vous ajustez","st3.d":"Plats, quantités, service : on adapte jusqu’à ce que tout vous convienne.","st4.t":"Le jour J","st4.d":"Le chef prend tout en charge, de la cuisine au service. Vous profitez de vos invités.",
-"devis.title":"Parlons de votre événement","devis.text":"Remplissez ces quelques champs : votre demande s’ouvre dans WhatsApp, déjà rédigée, il ne reste qu’à l’envoyer au chef.",
-"f.type":"Type d’événement","f.other":"Autre","f.date":"Date","f.guests":"Nombre d’invités","f.place":"Lieu","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Précisions (facultatif)","f.msgH":"Thème, régime alimentaire, budget, horaires…","f.send":"Envoyer sur WhatsApp","f.hint":"Rien n’est envoyé sans votre accord : WhatsApp s’ouvre avec le message prêt.","f.call":"Vous préférez appeler ?","f.errDate":"Indiquez la date de l’événement.","f.errGuests":"Indiquez le nombre d’invités.",
+fr:{_t:"Antoine Zulemaro, chef traiteur en Guyane",skip:"Aller au contenu",menu:"Menu",close:"Fermer",prev:"Précédente",next:"Suivante",book:"Réserver le chef","nav.chef":"Le chef","nav.svc":"Les prestations","nav.table":"La table",
+quote:"« La cuisine est un art qui se partage. Chaque saveur est une invitation à découvrir et savourer. »","manif.p1":"Des produits de Guyane, un savoir-faire gastronomique.","manif.p2":"Réception privée, entreprise, villa ou yacht : chaque table reçoit un menu écrit pour elle, de la première bouchée au dessert.",
+"chef.title":"Un chef guyanais, une cuisine de son pays","chef.p1":"Antoine Zulemaro a fondé AZ Traiteur en 2021 à Rémire-Montjoly. Il cuisine pour des réceptions privées, des entreprises et des événements en Guyane.","chef.p2":"Intronisé aux Toques Françaises, il défend une gastronomie exigeante, nourrie par les produits et les saveurs de la Guyane.","chef.cta":"Écrire au chef",
+"svc.intro":"Chaque événement reçoit un menu écrit pour lui. Voici les formats que le chef propose le plus souvent.",
+"s1.t":"Cocktails dînatoires","s1.d":"Bouchées servies au plateau, pour recevoir debout et laisser vos invités circuler.","s2.t":"Buffets","s2.d":"Des tables généreuses pour les mariages, les anniversaires et les grandes réceptions.","s3.t":"Dîners privés","s3.d":"Le chef cuisine chez vous et sert à l’assiette, pour quelques convives ou une grande tablée.","s4.t":"Événements d’entreprise","s4.d":"Séminaires, inaugurations, soirées clients : une cuisine à la hauteur de votre image.","s5.t":"Villa et yacht","s5.d":"Une prestation complète là où vous recevez, sur votre lieu de séjour comme à bord.","s6.t":"Concepts sur mesure","s6.d":"Un thème, une couleur, un produit : le chef imagine un menu exclusif autour de votre idée.",
+"table.text":"Quelques assiettes du chef, photographiées pendant ses prestations.","film.title":"Le buffet, en mouvement.","film.text":"Quelques secondes filmées pendant un événement : le dressage, le service, les premières bouchées.",
+"st1.t":"Vous décrivez votre événement","st1.d":"Date, lieu, nombre d’invités.","st2.t":"Le chef compose un menu","st2.d":"Proposition et devis détaillé.","st3.t":"Vous l’ajustez ensemble","st3.d":"Plats, quantités, service.","st4.t":"Le jour venu","st4.d":"Le chef s’occupe de tout, vous recevez.",
+"f.type":"Votre événement","f.other":"Autre","f.date":"Date","f.guests":"Invités","f.place":"Lieu","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Précisions","f.msgH":"Thème, régime alimentaire, horaires…","f.send":"Envoyer au chef","f.hint":"Votre demande s’ouvre dans WhatsApp, déjà rédigée. Rien ne part sans votre accord.","f.call":"Ou par téléphone :","f.errDate":"Indiquez la date de l’événement.","f.errGuests":"Indiquez le nombre d’invités.",
 "wa.hello":"Bonjour Chef, je souhaiterais un devis.","wa.type":"Événement","wa.date":"Date","wa.guests":"Invités","wa.place":"Lieu","wa.more":"Précisions",
-"foot.tag":"Traiteur et chef à domicile en Guyane.","foot.services":"Prestations","foot.contact":"Contact","foot.where":"Où","foot.area":"Déplacements dans toute la Guyane","foot.legal":"Mentions légales","foot.credit":"Maquette proposée par Ponti’Com","m.quote":"Devis",navMain:"Navigation principale",lang:"Langue",menu:"Menu"},
-en:{_title:"Chef Antoine Zulemaro, AZ Traiteur in French Guiana",skip:"Skip to content","nav.chef":"The chef","nav.services":"Services","nav.gallery":"Creations","nav.steps":"How it works","cta.quote":"Request a quote","cta.wa":"Message on WhatsApp",
-"hero.title":'<span class="l"><span>Chef Zulemaro’s</span></span><span class="l"><span>cooking,</span></span><span class="l"><span>at your table</span></span>',"hero.lead":"Cocktail receptions, buffets and private dinners, made with produce from French Guiana. At your villa, on a yacht or at your offices.","hero.see":"See his creations","hero.sign":"Chef, member of the Toques Françaises",
-"intro.statement":"Every event starts with a conversation: your guests, your venue, the occasion. Then the chef creates <em>a menu that exists only for your event.</em>","intro.p1":"Local produce, prepared with fine-dining craft.","intro.p2":"Fish, fruit, roots and spices from French Guiana: the chef starts from the best the land has to offer and presents it with care, from cocktail bites to plated dinners.",
-"chef.role":"Chef and founder of AZ Traiteur","chef.p1":"A chef from French Guiana, Antoine Zulemaro founded AZ Traiteur in 2021 in Rémire-Montjoly. He cooks for private receptions, companies and events across French Guiana.","chef.p2":"He was inducted into the Toques Françaises, an association of chefs dedicated to French gastronomy and to passing on the craft.","chef.quote":"“Cooking is an art meant to be shared. Every flavour is an invitation to discover and enjoy.”",
-"svc.title":"What the chef prepares for you","svc.intro":"Everything is tailored: the menu, the quantities, the service. These are the most requested formats.",
-"s1.t":"Cocktail receptions","s1.d":"Canapés and verrines served on trays, so your guests can mingle.","s2.t":"Buffets","s2.d":"Generous, beautifully dressed tables for weddings, birthdays and large receptions.","s3.t":"Private dinners","s3.d":"The chef cooks at your home and serves plated courses, for a few guests or a long table.","s4.t":"Corporate events","s4.d":"Seminars, openings, client evenings: food that lives up to your brand.","s5.t":"Villa and yacht","s5.d":"A full service wherever you host, at your holiday home or on board.","s6.t":"Bespoke concepts","s6.d":"A theme, a colour, an ingredient: the chef designs an exclusive menu around your idea.",
-"film.title":"An AZ buffet, from the inside","film.text":"Plating, service, first bites: a few seconds filmed during an event.",
-"gal.title":"On the plate","gal.text":"A few of the chef’s creations, photographed during his events. Tap a photo to enlarge it.",
-"steps.title":"How it works","st1.t":"You get in touch","st1.d":"Date, venue, number of guests and type of event, on WhatsApp or with the form.","st2.t":"The chef suggests a menu","st2.d":"He comes back to you with a proposal and a detailed quote.","st3.t":"You fine-tune","st3.d":"Dishes, quantities, service: everything is adjusted until it suits you.","st4.t":"On the day","st4.d":"The chef takes care of everything, from cooking to service. You enjoy your guests.",
-"devis.title":"Tell us about your event","devis.text":"Fill in a few fields: your request opens in WhatsApp, already written. All that’s left is to send it to the chef.",
-"f.type":"Type of event","f.other":"Other","f.date":"Date","f.guests":"Number of guests","f.place":"Venue","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Details (optional)","f.msgH":"Theme, dietary needs, budget, timing…","f.send":"Send on WhatsApp","f.hint":"Nothing is sent without your approval: WhatsApp opens with the message ready.","f.call":"Prefer to call?","f.errDate":"Please enter the date of the event.","f.errGuests":"Please enter the number of guests.",
+"ft.tag":"Chef traiteur et chef à domicile en Guyane.","ft.contact":"Contact","ft.where":"Adresse","ft.legal":"Mentions légales","ft.credit":"Maquette proposée par Ponti’Com",
+amb:"Il est {h} à Rémire-Montjoly{t}.",ph:["La Guyane s’endort.","Le jour se lève sur l’Atlantique.","Le soleil est haut sur la Guyane.","La chaleur retombe doucement.","La nuit tombe, les tables se dressent."]},
+en:{_t:"Antoine Zulemaro, chef and caterer in French Guiana",skip:"Skip to content",menu:"Menu",close:"Close",prev:"Previous",next:"Next",book:"Book the chef","nav.chef":"The chef","nav.svc":"Services","nav.table":"The table",
+quote:"“Cooking is an art meant to be shared. Every flavour is an invitation to discover and savour.”","manif.p1":"Produce from French Guiana, fine-dining craft.","manif.p2":"Private reception, company, villa or yacht: every table gets a menu written for it, from the first bite to dessert.",
+"chef.title":"A chef from French Guiana, cooking from his land","chef.p1":"Antoine Zulemaro founded AZ Traiteur in 2021 in Rémire-Montjoly. He cooks for private receptions, companies and events across French Guiana.","chef.p2":"Inducted into the Toques Françaises, he stands for demanding gastronomy, rooted in the produce and flavours of French Guiana.","chef.cta":"Write to the chef",
+"svc.intro":"Every event gets a menu written for it. These are the formats the chef offers most often.",
+"s1.t":"Cocktail receptions","s1.d":"Bites served on trays, so your guests can stand and mingle.","s2.t":"Buffets","s2.d":"Generous tables for weddings, birthdays and large receptions.","s3.t":"Private dinners","s3.d":"The chef cooks at your home and serves plated courses, for a few guests or a long table.","s4.t":"Corporate events","s4.d":"Seminars, openings, client evenings: food that lives up to your brand.","s5.t":"Villa and yacht","s5.d":"A full service wherever you host, at your holiday home or on board.","s6.t":"Bespoke concepts","s6.d":"A theme, a colour, an ingredient: the chef designs an exclusive menu around your idea.",
+"table.text":"A few of the chef’s plates, photographed during his events.","film.title":"The buffet, in motion.","film.text":"A few seconds filmed during an event: plating, service, the first bites.",
+"st1.t":"You describe your event","st1.d":"Date, venue, number of guests.","st2.t":"The chef writes a menu","st2.d":"Proposal and detailed quote.","st3.t":"You fine-tune it together","st3.d":"Dishes, quantities, service.","st4.t":"On the day","st4.d":"The chef handles everything, you host.",
+"f.type":"Your event","f.other":"Other","f.date":"Date","f.guests":"Guests","f.place":"Venue","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Details","f.msgH":"Theme, dietary needs, timing…","f.send":"Send to the chef","f.hint":"Your request opens in WhatsApp, already written. Nothing is sent without your approval.","f.call":"Or by phone:","f.errDate":"Please enter the date of the event.","f.errGuests":"Please enter the number of guests.",
 "wa.hello":"Hello Chef, I would like a quote.","wa.type":"Event","wa.date":"Date","wa.guests":"Guests","wa.place":"Venue","wa.more":"Details",
-"foot.tag":"Caterer and private chef in French Guiana.","foot.services":"Services","foot.contact":"Contact","foot.where":"Where","foot.area":"Available across French Guiana","foot.legal":"Legal notice","foot.credit":"Mock-up by Ponti’Com","m.quote":"Quote",navMain:"Main navigation",lang:"Language",menu:"Menu"},
-es:{_title:"Chef Antoine Zulemaro, AZ Traiteur en la Guayana Francesa",skip:"Ir al contenido","nav.chef":"El chef","nav.services":"Servicios","nav.gallery":"Creaciones","nav.steps":"Cómo funciona","cta.quote":"Pedir presupuesto","cta.wa":"Escribir por WhatsApp",
-"hero.title":'<span class="l"><span>La cocina</span></span><span class="l"><span>del chef Zulemaro,</span></span><span class="l"><span>en su mesa</span></span>',"hero.lead":"Cócteles, bufés y cenas privadas, preparados con productos de la Guayana Francesa. En su villa, en un yate o en su empresa.","hero.see":"Ver sus creaciones","hero.sign":"Chef, miembro de los Toques Françaises",
-"intro.statement":"Cada servicio empieza con una conversación: sus invitados, el lugar, la ocasión. Después, el chef crea <em>un menú que solo existe para su evento.</em>","intro.p1":"Productos locales, trabajados con oficio gastronómico.","intro.p2":"Pescados, frutas, raíces y especias de la Guayana: el chef parte de lo mejor de la tierra y lo presenta con esmero, del bocado de cóctel al plato de cena.",
-"chef.role":"Chef y fundador de AZ Traiteur","chef.p1":"Chef guayanés, Antoine Zulemaro fundó AZ Traiteur en 2021 en Rémire-Montjoly. Cocina para recepciones privadas, empresas y eventos en la Guayana Francesa.","chef.p2":"Fue admitido en los Toques Françaises, asociación de chefs comprometidos con la gastronomía francesa y la transmisión del oficio.","chef.quote":"«La cocina es un arte que se comparte. Cada sabor es una invitación a descubrir y disfrutar.»",
-"svc.title":"Lo que el chef prepara para usted","svc.intro":"Todo es a medida: el menú, las cantidades, el servicio. Estos son los formatos más solicitados.",
-"s1.t":"Cócteles","s1.d":"Bocados y vasitos servidos en bandeja, para recibir de pie y que sus invitados circulen.","s2.t":"Bufés","s2.d":"Mesas generosas y bien presentadas para bodas, cumpleaños y grandes recepciones.","s3.t":"Cenas privadas","s3.d":"El chef cocina en su casa y sirve al plato, para pocos comensales o una gran mesa.","s4.t":"Eventos de empresa","s4.d":"Seminarios, inauguraciones, veladas con clientes: una cocina a la altura de su imagen.","s5.t":"Villa y yate","s5.d":"Un servicio completo donde usted reciba, en su lugar de estancia o a bordo.","s6.t":"Conceptos a medida","s6.d":"Un tema, un color, un producto: el chef imagina un menú exclusivo en torno a su idea.",
-"film.title":"Un bufé AZ, desde dentro","film.text":"Emplatado, servicio, primeros bocados: unos segundos filmados durante un evento.",
-"gal.title":"En el plato","gal.text":"Algunas creaciones del chef, fotografiadas en sus servicios. Toque una foto para ampliarla.",
-"steps.title":"Cómo funciona","st1.t":"Usted escribe","st1.d":"Fecha, lugar, número de invitados y tipo de evento, por WhatsApp o con el formulario.","st2.t":"El chef le propone un menú","st2.d":"Le responde con una propuesta y un presupuesto detallado.","st3.t":"Usted ajusta","st3.d":"Platos, cantidades, servicio: se adapta hasta que todo le convenga.","st4.t":"El gran día","st4.d":"El chef se encarga de todo, de la cocina al servicio. Usted disfruta de sus invitados.",
-"devis.title":"Hablemos de su evento","devis.text":"Rellene estos campos: su solicitud se abre en WhatsApp ya redactada, solo queda enviarla al chef.",
-"f.type":"Tipo de evento","f.other":"Otro","f.date":"Fecha","f.guests":"Número de invitados","f.place":"Lugar","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Detalles (opcional)","f.msgH":"Tema, dieta, presupuesto, horarios…","f.send":"Enviar por WhatsApp","f.hint":"Nada se envía sin su acuerdo: WhatsApp se abre con el mensaje listo.","f.call":"¿Prefiere llamar?","f.errDate":"Indique la fecha del evento.","f.errGuests":"Indique el número de invitados.",
+"ft.tag":"Caterer and private chef in French Guiana.","ft.contact":"Contact","ft.where":"Address","ft.legal":"Legal notice","ft.credit":"Mock-up by Ponti’Com",
+amb:"It is {h} in Rémire-Montjoly{t}.",ph:["French Guiana is asleep.","Day breaks over the Atlantic.","The sun is high over French Guiana.","The heat is slowly easing.","Night falls, tables are being set."]},
+es:{_t:"Antoine Zulemaro, chef y catering en la Guayana Francesa",skip:"Ir al contenido",menu:"Menú",close:"Cerrar",prev:"Anterior",next:"Siguiente",book:"Reservar al chef","nav.chef":"El chef","nav.svc":"Servicios","nav.table":"La mesa",
+quote:"«La cocina es un arte que se comparte. Cada sabor es una invitación a descubrir y saborear.»","manif.p1":"Productos de la Guayana, oficio gastronómico.","manif.p2":"Recepción privada, empresa, villa o yate: cada mesa recibe un menú escrito para ella, del primer bocado al postre.",
+"chef.title":"Un chef guayanés, una cocina de su tierra","chef.p1":"Antoine Zulemaro fundó AZ Traiteur en 2021 en Rémire-Montjoly. Cocina para recepciones privadas, empresas y eventos en la Guayana Francesa.","chef.p2":"Admitido en los Toques Françaises, defiende una gastronomía exigente, nutrida por los productos y sabores de la Guayana.","chef.cta":"Escribir al chef",
+"svc.intro":"Cada evento recibe un menú escrito para él. Estos son los formatos que el chef propone con más frecuencia.",
+"s1.t":"Cócteles","s1.d":"Bocados servidos en bandeja, para recibir de pie y que sus invitados circulen.","s2.t":"Bufés","s2.d":"Mesas generosas para bodas, cumpleaños y grandes recepciones.","s3.t":"Cenas privadas","s3.d":"El chef cocina en su casa y sirve al plato, para pocos comensales o una gran mesa.","s4.t":"Eventos de empresa","s4.d":"Seminarios, inauguraciones, veladas con clientes: una cocina a la altura de su imagen.","s5.t":"Villa y yate","s5.d":"Un servicio completo donde usted reciba, en su lugar de estancia o a bordo.","s6.t":"Conceptos a medida","s6.d":"Un tema, un color, un producto: el chef imagina un menú exclusivo en torno a su idea.",
+"table.text":"Algunos platos del chef, fotografiados durante sus servicios.","film.title":"El bufé, en movimiento.","film.text":"Unos segundos filmados durante un evento: el emplatado, el servicio, los primeros bocados.",
+"st1.t":"Usted describe su evento","st1.d":"Fecha, lugar, número de invitados.","st2.t":"El chef compone un menú","st2.d":"Propuesta y presupuesto detallado.","st3.t":"Lo ajustan juntos","st3.d":"Platos, cantidades, servicio.","st4.t":"El día del evento","st4.d":"El chef se encarga de todo, usted recibe.",
+"f.type":"Su evento","f.other":"Otro","f.date":"Fecha","f.guests":"Invitados","f.place":"Lugar","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Detalles","f.msgH":"Tema, dieta, horarios…","f.send":"Enviar al chef","f.hint":"Su solicitud se abre en WhatsApp ya redactada. Nada se envía sin su acuerdo.","f.call":"O por teléfono:","f.errDate":"Indique la fecha del evento.","f.errGuests":"Indique el número de invitados.",
 "wa.hello":"Hola Chef, quisiera un presupuesto.","wa.type":"Evento","wa.date":"Fecha","wa.guests":"Invitados","wa.place":"Lugar","wa.more":"Detalles",
-"foot.tag":"Catering y chef a domicilio en la Guayana Francesa.","foot.services":"Servicios","foot.contact":"Contacto","foot.where":"Dónde","foot.area":"Desplazamientos por toda la Guayana","foot.legal":"Aviso legal","foot.credit":"Maqueta propuesta por Ponti’Com","m.quote":"Presupuesto",navMain:"Navegación principal",lang:"Idioma",menu:"Menú"},
-pt:{_title:"Chef Antoine Zulemaro, AZ Traiteur na Guiana Francesa",skip:"Ir para o conteúdo","nav.chef":"O chef","nav.services":"Serviços","nav.gallery":"Criações","nav.steps":"Como funciona","cta.quote":"Pedir orçamento","cta.wa":"Escrever no WhatsApp",
-"hero.title":'<span class="l"><span>A cozinha</span></span><span class="l"><span>do chef Zulemaro,</span></span><span class="l"><span>na sua mesa</span></span>',"hero.lead":"Coquetéis, bufês e jantares privados, preparados com produtos da Guiana Francesa. Na sua casa, num iate ou na sua empresa.","hero.see":"Ver as criações","hero.sign":"Chef, membro dos Toques Françaises",
-"intro.statement":"Cada serviço começa com uma conversa: os seus convidados, o local, a ocasião. Depois, o chef cria <em>um menu que só existe para o seu evento.</em>","intro.p1":"Produtos locais, trabalhados com saber gastronómico.","intro.p2":"Peixes, frutas, raízes e especiarias da Guiana: o chef parte do melhor que a terra oferece e apresenta-o com cuidado, do petisco de coquetel ao prato do jantar.",
-"chef.role":"Chef e fundador da AZ Traiteur","chef.p1":"Chef guianense, Antoine Zulemaro fundou a AZ Traiteur em 2021 em Rémire-Montjoly. Cozinha para receções privadas, empresas e eventos na Guiana Francesa.","chef.p2":"Foi admitido nos Toques Françaises, associação de chefs empenhados na gastronomia francesa e na transmissão do ofício.","chef.quote":"«A cozinha é uma arte que se partilha. Cada sabor é um convite a descobrir e saborear.»",
-"svc.title":"O que o chef prepara para si","svc.intro":"Tudo é feito à medida: o menu, as quantidades, o serviço. Estes são os formatos mais pedidos.",
-"s1.t":"Coquetéis","s1.d":"Petiscos e copinhos servidos em bandeja, para receber de pé e deixar os convidados circular.","s2.t":"Bufês","s2.d":"Mesas generosas e bem montadas para casamentos, aniversários e grandes receções.","s3.t":"Jantares privados","s3.d":"O chef cozinha em sua casa e serve à mesa, para poucos convidados ou uma grande mesa.","s4.t":"Eventos de empresa","s4.d":"Seminários, inaugurações, noites com clientes: uma cozinha à altura da sua imagem.","s5.t":"Casa e iate","s5.d":"Um serviço completo onde receber, no local da sua estadia ou a bordo.","s6.t":"Conceitos à medida","s6.d":"Um tema, uma cor, um produto: o chef imagina um menu exclusivo à volta da sua ideia.",
-"film.title":"Um bufê AZ, visto por dentro","film.text":"Empratamento, serviço, primeiras dentadas: alguns segundos filmados durante um evento.",
-"gal.title":"No prato","gal.text":"Algumas criações do chef, fotografadas nos seus eventos. Toque numa foto para a ampliar.",
-"steps.title":"Como funciona","st1.t":"Escreve-nos","st1.d":"Data, local, número de convidados e tipo de evento, por WhatsApp ou pelo formulário.","st2.t":"O chef propõe um menu","st2.d":"Responde com uma proposta e um orçamento detalhado.","st3.t":"Ajusta ao seu gosto","st3.d":"Pratos, quantidades, serviço: adapta-se até tudo estar a seu gosto.","st4.t":"No grande dia","st4.d":"O chef trata de tudo, da cozinha ao serviço. Você aproveita os seus convidados.",
-"devis.title":"Fale-nos do seu evento","devis.text":"Preencha estes campos: o seu pedido abre no WhatsApp já escrito, só falta enviá-lo ao chef.",
-"f.type":"Tipo de evento","f.other":"Outro","f.date":"Data","f.guests":"Número de convidados","f.place":"Local","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Detalhes (opcional)","f.msgH":"Tema, dieta, orçamento, horários…","f.send":"Enviar pelo WhatsApp","f.hint":"Nada é enviado sem o seu acordo: o WhatsApp abre com a mensagem pronta.","f.call":"Prefere ligar?","f.errDate":"Indique a data do evento.","f.errGuests":"Indique o número de convidados.",
+"ft.tag":"Catering y chef a domicilio en la Guayana Francesa.","ft.contact":"Contacto","ft.where":"Dirección","ft.legal":"Aviso legal","ft.credit":"Maqueta propuesta por Ponti’Com",
+amb:"Son las {h} en Rémire-Montjoly{t}.",ph:["La Guayana duerme.","Amanece sobre el Atlántico.","El sol está alto sobre la Guayana.","El calor baja poco a poco.","Cae la noche, se ponen las mesas."]},
+pt:{_t:"Antoine Zulemaro, chef e catering na Guiana Francesa",skip:"Ir para o conteúdo",menu:"Menu",close:"Fechar",prev:"Anterior",next:"Seguinte",book:"Reservar o chef","nav.chef":"O chef","nav.svc":"Serviços","nav.table":"A mesa",
+quote:"«A cozinha é uma arte que se partilha. Cada sabor é um convite a descobrir e saborear.»","manif.p1":"Produtos da Guiana, saber gastronómico.","manif.p2":"Receção privada, empresa, casa ou iate: cada mesa recebe um menu escrito para ela, da primeira dentada à sobremesa.",
+"chef.title":"Um chef guianense, uma cozinha da sua terra","chef.p1":"Antoine Zulemaro fundou a AZ Traiteur em 2021 em Rémire-Montjoly. Cozinha para receções privadas, empresas e eventos na Guiana Francesa.","chef.p2":"Admitido nos Toques Françaises, defende uma gastronomia exigente, alimentada pelos produtos e sabores da Guiana.","chef.cta":"Escrever ao chef",
+"svc.intro":"Cada evento recebe um menu escrito para ele. Estes são os formatos que o chef propõe com mais frequência.",
+"s1.t":"Coquetéis","s1.d":"Petiscos servidos em bandeja, para receber de pé e deixar os convidados circular.","s2.t":"Bufês","s2.d":"Mesas generosas para casamentos, aniversários e grandes receções.","s3.t":"Jantares privados","s3.d":"O chef cozinha em sua casa e serve à mesa, para poucos convidados ou uma grande mesa.","s4.t":"Eventos de empresa","s4.d":"Seminários, inaugurações, noites com clientes: uma cozinha à altura da sua imagem.","s5.t":"Casa e iate","s5.d":"Um serviço completo onde receber, no local da sua estadia ou a bordo.","s6.t":"Conceitos à medida","s6.d":"Um tema, uma cor, um produto: o chef imagina um menu exclusivo à volta da sua ideia.",
+"table.text":"Alguns pratos do chef, fotografados nos seus eventos.","film.title":"O bufê, em movimento.","film.text":"Alguns segundos filmados durante um evento: o empratamento, o serviço, as primeiras dentadas.",
+"st1.t":"Descreve o seu evento","st1.d":"Data, local, número de convidados.","st2.t":"O chef compõe um menu","st2.d":"Proposta e orçamento detalhado.","st3.t":"Ajustam juntos","st3.d":"Pratos, quantidades, serviço.","st4.t":"No dia","st4.d":"O chef trata de tudo, você recebe.",
+"f.type":"O seu evento","f.other":"Outro","f.date":"Data","f.guests":"Convidados","f.place":"Local","f.placeH":"Cayenne, Kourou, Rémire-Montjoly…","f.msg":"Detalhes","f.msgH":"Tema, dieta, horários…","f.send":"Enviar ao chef","f.hint":"O seu pedido abre no WhatsApp já escrito. Nada é enviado sem o seu acordo.","f.call":"Ou por telefone:","f.errDate":"Indique a data do evento.","f.errGuests":"Indique o número de convidados.",
 "wa.hello":"Olá Chef, gostaria de um orçamento.","wa.type":"Evento","wa.date":"Data","wa.guests":"Convidados","wa.place":"Local","wa.more":"Detalhes",
-"foot.tag":"Catering e chef ao domicílio na Guiana Francesa.","foot.services":"Serviços","foot.contact":"Contacto","foot.where":"Onde","foot.area":"Deslocações em toda a Guiana","foot.legal":"Aviso legal","foot.credit":"Maquete proposta pela Ponti’Com","m.quote":"Orçamento",navMain:"Navegação principal",lang:"Idioma",menu:"Menu"}
+"ft.tag":"Catering e chef ao domicílio na Guiana Francesa.","ft.contact":"Contacto","ft.where":"Morada","ft.legal":"Aviso legal","ft.credit":"Maquete proposta pela Ponti’Com",
+amb:"São {h} em Rémire-Montjoly{t}.",ph:["A Guiana adormece.","O dia nasce sobre o Atlântico.","O sol vai alto sobre a Guiana.","O calor abranda devagar.","Cai a noite, as mesas são postas."]}
 };
-let LANG='fr';
-function applyLang(l,animate){
+let LANG='fr',TEMP=null;
+function ambient(){
+  const d=T[LANG],now=new Date();
+  const h=+new Intl.DateTimeFormat('en-GB',{timeZone:'America/Cayenne',hour:'numeric',hour12:false}).format(now)%24;
+  const hm=new Intl.DateTimeFormat(LANG,{timeZone:'America/Cayenne',hour:'2-digit',minute:'2-digit'}).format(now);
+  const i=h<5?0:h<10?1:h<15?2:h<18?3:h<22?4:0;
+  document.getElementById('ambient').textContent=d.amb.replace('{h}',hm).replace('{t}',TEMP!=null?', '+TEMP+'\u00a0°C':'')+' '+d.ph[i];
+}
+function applyLang(l,anim){
   if(!T[l])l='fr';LANG=l;const d=T[l];
   const run=()=>{
-    document.documentElement.lang=l;document.title=d._title;
-    document.querySelectorAll('[data-t]').forEach(e=>{const v=d[e.dataset.t];if(v!=null)e.innerHTML=v});
+    document.documentElement.lang=l;document.title=d._t;
+    document.querySelectorAll('[data-t]').forEach(e=>{const v=d[e.dataset.t];if(v!=null)e.textContent=v});
     document.querySelectorAll('[data-tp]').forEach(e=>{const v=d[e.dataset.tp];if(v!=null)e.placeholder=v});
-    document.querySelectorAll('[data-t-aria]').forEach(e=>e.setAttribute('aria-label',d[e.dataset.tAria]));
-    document.querySelectorAll('.langs').forEach(e=>e.setAttribute('aria-label',d.lang));
-    document.getElementById('burger').setAttribute('aria-label',d.menu);
-    document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-    if(document.body.classList.contains('loaded'))document.querySelectorAll('.hero h1 .l>span').forEach(s=>s.style.transform='none');
+    document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-current',b.dataset.lang===l));
+    document.getElementById('langBtn').textContent=l.toUpperCase();
+    document.querySelector('#menuBtn span').textContent=document.body.classList.contains('open')?d.close:d.menu;
+    ambient();
   };
-  if(animate&&!reduce){document.body.classList.add('lang-swap');setTimeout(()=>{run();document.body.classList.remove('lang-swap')},220)}else run();
+  if(anim&&!reduce){document.body.classList.add('lang-swap');setTimeout(()=>{run();document.body.classList.remove('lang-swap')},320)}else run();
   try{localStorage.setItem('az-lang',l)}catch(e){}
 }
 (function(){
+  const lang=document.getElementById('lang'),langBtn=document.getElementById('langBtn');
   let l=null;try{l=localStorage.getItem('az-lang')}catch(e){}
   if(!l){const n=(navigator.language||'fr').slice(0,2);l=T[n]?n:'fr'}
   applyLang(l,false);
-  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang,true)));
+  const closeLang=()=>{lang.classList.remove('show');langBtn.setAttribute('aria-expanded',false)};
+  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{applyLang(b.dataset.lang,true);closeLang()}));
+  langBtn.addEventListener('click',e=>{e.stopPropagation();langBtn.setAttribute('aria-expanded',lang.classList.toggle('show'))});
+  document.addEventListener('click',closeLang);
+  setInterval(ambient,30000);
+  fetch('https://api.open-meteo.com/v1/forecast?latitude=4.92&longitude=-52.28&current=temperature_2m&timezone=America%2FCayenne').then(r=>r.json()).then(j=>{TEMP=Math.round(j.current.temperature_2m);ambient()}).catch(()=>{});
 })();
 
-addEventListener('load',()=>requestAnimationFrame(()=>document.body.classList.add('loaded')));
-setTimeout(()=>document.body.classList.add('loaded'),1500);
-
-/* ---------- En-tête et barre mobile (observateurs) ---------- */
+/* Ouverture : l'écran se lève dès que la photo du héros est prête */
 (function(){
-  const top=document.getElementById('top'),bar=document.getElementById('mbar'),hero=document.querySelector('.hero');
-  const mk=css=>{const s=document.createElement('div');s.style.cssText='position:absolute;left:0;width:1px;pointer-events:none;'+css;hero.appendChild(s);return s};
-  new IntersectionObserver(([e])=>top.classList.toggle('scrolled',!e.isIntersecting)).observe(mk('top:0;height:60px'));
-  new IntersectionObserver(([e])=>bar.classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(mk('top:65%;height:1px'));
+  const go=()=>document.body.classList.add('ready');
+  if(reduce){go();return}
+  const img=document.querySelector('.hero .bg img'),t0=performance.now();
+  const done=()=>setTimeout(go,Math.max(0,900-(performance.now()-t0)));
+  if(img.complete)done();else{img.addEventListener('load',done,{once:true});img.addEventListener('error',done,{once:true})}
+  setTimeout(go,2500);
 })();
 
-/* ---------- Menu mobile ---------- */
+/* Défilement doux, souris uniquement */
+let lenis=null;
+if(!reduce&&window.Lenis&&matchMedia('(pointer:fine)').matches){
+  lenis=new Lenis({duration:1.15,easing:t=>1-Math.pow(1-t,4)});
+  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);
+}
+function goTo(id){
+  const top=id==='#top',el=top?null:document.querySelector(id);if(!top&&!el)return;
+  if(lenis)lenis.scrollTo(top?0:el,{offset:top?0:-70});
+  else scrollTo({top:top?0:el.getBoundingClientRect().top+scrollY-70,behavior:reduce?'auto':'smooth'});
+}
+
+/* Menu plein écran */
 (function(){
-  const b=document.getElementById('burger'),m=document.getElementById('mnav');
-  const set=o=>{document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o)};
-  b.addEventListener('click',()=>set(!document.body.classList.contains('menu-open')));
-  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
-  addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+  const btn=document.getElementById('menuBtn'),ov=document.getElementById('ov'),pics=[...ov.querySelectorAll('.pic img')];
+  const set=o=>{document.body.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.querySelector('span').textContent=o?T[LANG].close:T[LANG].menu;if(lenis)o?lenis.stop():lenis.start()};
+  btn.addEventListener('click',()=>set(!document.body.classList.contains('open')));
+  ov.querySelectorAll('[data-pic]').forEach(a=>a.addEventListener('pointerenter',()=>pics.forEach((p,k)=>p.classList.toggle('on',k===+a.dataset.pic))));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('open'))set(false)});
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();const id=a.getAttribute('href');
+    if(document.body.classList.contains('open')){set(false);setTimeout(()=>goTo(id),420)}else goTo(id);
+  }));
 })();
 
-/* ---------- Ancres ---------- */
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
-  const id=a.getAttribute('href');e.preventDefault();
-  const y=id==='#main'?0:document.querySelector(id).getBoundingClientRect().top+scrollY-64;
-  scrollTo({top:y,behavior:reduce?'auto':'smooth'});
-}));
-
-/* ---------- Apparitions ---------- */
+/* En-tête et barre mobile */
 (function(){
-  const els=document.querySelectorAll('[data-r],[data-w]');
+  const hd=document.getElementById('hd'),mb=document.getElementById('mb'),hero=document.querySelector('.hero'),book=document.getElementById('reserver');
+  let pastHero=false,inBook=false;const upd=()=>{hd.classList.toggle('solid',pastHero);mb.classList.toggle('show',pastHero&&!inBook)};
+  new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd()},{rootMargin:'-80px 0px 0px 0px'}).observe(hero);
+  new IntersectionObserver(([e])=>{inBook=e.isIntersecting;upd()},{threshold:0}).observe(book);
+})();
+
+/* Apparitions */
+(function(){
+  const els=document.querySelectorAll('.rv,.mv');
   if(reduce||!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
-  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -5% 0px',threshold:0});
   els.forEach(e=>io.observe(e));
 })();
 
-/* ---------- Prestations : image qui suit le curseur ---------- */
+/* Prestations */
 (function(){
-  const f=document.getElementById('float'),imgs=[...f.querySelectorAll('img')],list=document.getElementById('slist');
-  if(!matchMedia('(hover:hover) and (min-width:921px)').matches)return;
-  let tx=0,ty=0,x=0,y=0,raf=null,active=false;
-  function loop(){x+=(tx-x)*.14;y+=(ty-y)*.14;f.style.transform='translate3d('+(x-150)+'px,'+(y-187)+'px,0) scale('+(active?1:.85)+')';raf=active||Math.abs(tx-x)>.5?requestAnimationFrame(loop):null}
-  list.addEventListener('pointermove',e=>{tx=e.clientX+40;ty=e.clientY;if(!raf)raf=requestAnimationFrame(loop)});
-  list.querySelectorAll('li').forEach(li=>li.addEventListener('pointerenter',e=>{const i=+li.dataset.img;imgs.forEach((im,k)=>im.classList.toggle('on',k===i));if(!active){x=tx=e.clientX+40;y=ty=e.clientY}active=true;f.classList.add('on');if(!raf)raf=requestAnimationFrame(loop)}));
-  list.addEventListener('pointerleave',()=>{active=false;f.classList.remove('on')});
+  const btns=[...document.querySelectorAll('#slist button')],imgs=[...document.querySelectorAll('.spic img')];
+  const sel=b=>{btns.forEach(x=>x.setAttribute('aria-expanded',x===b));imgs.forEach((im,k)=>im.classList.toggle('on',k===+b.dataset.i))};
+  btns.forEach(b=>{b.addEventListener('click',()=>sel(b));b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')sel(b)})});
 })();
 
-/* ---------- Vidéo : lecture seulement quand elle est visible ---------- */
+/* Vidéo */
 (function(){
   const v=document.getElementById('vid');if(reduce)return;
-  new IntersectionObserver(([e])=>{if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()},{threshold:.25}).observe(v);
+  new IntersectionObserver(([e])=>{if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()},{threshold:.2}).observe(v);
 })();
 
-/* ---------- Galerie ---------- */
+/* Visionneuse */
 (function(){
-  const btns=[...document.querySelectorAll('#masonry button')],lb=document.getElementById('lb'),im=document.getElementById('lbimg'),c=document.getElementById('lbc');let i=0;
-  const show=k=>{i=(k+btns.length)%btns.length;const s=btns[i].querySelector('img');im.src=s.src;im.alt=s.alt;c.textContent=(i+1)+' / '+btns.length};
-  btns.forEach((b,k)=>b.addEventListener('click',()=>{show(k);lb.showModal()}));
+  const btns=[...document.querySelectorAll('#scatter button')],lb=document.getElementById('lb'),im=document.getElementById('lbimg'),c=document.getElementById('lbc'),t=document.getElementById('lbt');let i=0;
+  const show=k=>{i=(k+btns.length)%btns.length;const s=btns[i].querySelector('img');im.src=s.src;im.alt=s.alt;t.textContent=s.alt;c.textContent=(i+1)+' / '+btns.length};
+  btns.forEach((b,k)=>b.addEventListener('click',()=>{show(k);lb.showModal();if(lenis)lenis.stop()}));
+  lb.addEventListener('close',()=>{if(lenis)lenis.start()});
+  document.getElementById('lbx').addEventListener('click',()=>lb.close());
   document.getElementById('lbp').addEventListener('click',()=>show(i-1));
   document.getElementById('lbn').addEventListener('click',()=>show(i+1));
-  document.getElementById('lbx').addEventListener('click',()=>lb.close());
-  lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
   lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
   let sx=null;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
   lb.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(dx<0?i+1:i-1);sx=null});
 })();
 
-/* ---------- Devis vers WhatsApp ---------- */
+/* Demande vers WhatsApp */
 (function(){
   const f=document.getElementById('form'),err=document.getElementById('err');
   f.addEventListener('submit',e=>{
     e.preventDefault();const d=T[LANG];
-    const type=d[f.type.value],date=f.date.value,g=f.guests.value.trim(),p=f.place.value.trim(),m=f.msg.value.trim();
-    if(!date){err.textContent=d['f.errDate'];f.date.focus();return}
-    if(!g){err.textContent=d['f.errGuests'];f.guests.focus();return}
+    const type=d[f.querySelector('input[name=type]:checked').value],date=f.elements.date.value,g=f.elements.guests.value.trim(),p=f.elements.place.value.trim(),m=f.elements.msg.value.trim();
+    if(!date){err.textContent=d['f.errDate'];f.elements.date.focus();return}
+    if(!g){err.textContent=d['f.errGuests'];f.elements.guests.focus();return}
     err.textContent='';
     const nice=new Date(date+'T12:00').toLocaleDateString(LANG,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-    let t=d['wa.hello']+'\n\n'+d['wa.type']+' : '+type+'\n'+d['wa.date']+' : '+nice+'\n'+d['wa.guests']+' : '+g;
-    if(p)t+='\n'+d['wa.place']+' : '+p;
-    if(m)t+='\n'+d['wa.more']+' : '+m;
-    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener');
+    let txt=d['wa.hello']+'\n\n'+d['wa.type']+' : '+type+'\n'+d['wa.date']+' : '+nice+'\n'+d['wa.guests']+' : '+g;
+    if(p)txt+='\n'+d['wa.place']+' : '+p;if(m)txt+='\n'+d['wa.more']+' : '+m;
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank','noopener');
   });
 })();
 </script>
